@@ -11,6 +11,7 @@ description: "In 2014 Satya Nadella started with culture rather than products, m
 slug: "satya-nadella-empathy-microsoft-culture"
 video: "/videos/satya-nadella-empathy-microsoft-culture.mp4"
 images: ["/images/og/satya-nadella-empathy-microsoft-culture.png"]
+videoDuration: "PT4M41S"
 ---
 
 ## Satya Nadella and the Empathy-Led Culture Change at Microsoft
@@ -35,6 +36,8 @@ Empathy is a leadership capability, not a soft substitute for accountability. Bu
 
 ---
 
+<div lang="zh-Hant">
+
 ## 薩提亞・納德拉如何以同理心改變微軟
 
 2014 年，薩提亞・納德拉（Satya Nadella）接任微軟執行長時，公司正面對成長放緩與內部競爭文化的挑戰。納德拉沒有只把轉型視為產品或組織圖的調整，而是從文化著手：他鼓勵員工由「無所不知」轉向「不斷學習」，把好奇心、傾聽與同理心放進領導工作的核心。
@@ -58,3 +61,6 @@ Empathy is a leadership capability, not a soft substitute for accountability. Bu
 ---
 
 *資料來源：每日管理故事系列，2026-11-07*
+
+
+</div>

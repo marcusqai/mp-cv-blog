@@ -10,6 +10,7 @@ tags:
 summary: "Brené Brown discovered that the best leaders are not perfect — they are brave enough to be vulnerable. Here is what that means for quality management."
 description: "Brené Brown found that the best leaders are not perfect — they are brave enough to be vulnerable. What that means for quality management and trust."
 images: ["/images/og/the-courage-to-be-flawed.png"]
+videoDuration: "PT3M11S"
 ---
 
 There is a CEO who stood in front of five hundred employees and said something that would have ended most careers.

@@ -113,6 +113,8 @@ When Lawler finally revealed he was CIA, the target initially cried and refused.
 
 ---
 
+<div lang="zh-Hant">
+
 ## 超級溝通者：掌握三個溝通頻道
 
 ## 沒有人教過我們的舞蹈
@@ -224,3 +226,6 @@ Jim Lawler，一位中情局特務，成功招募外國政府官員為情報資�
 - Howard Giles (1973). Communication Accommodation Theory
 - Altman & Taylor (1973). Social Penetration Theory
 - Bilibili Video: BV1DFL26XEyE by 懶人讀書
+
+
+</div>

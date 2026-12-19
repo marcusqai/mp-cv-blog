@@ -102,6 +102,8 @@ It is not that children lack discipline. It is that the systems we build for the
 
 ---
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 ## 每個家長都問過的問題
@@ -190,3 +192,6 @@ It is not that children lack discipline. It is that the systems we build for the
 讓孩子玩六個小時的同樣原則，可以讓團隊成員在困難項目上保持投入，可以讓學生在挑戰性材料面前保持動力，可以讓任何人在想要放棄的自然衝動下繼續前進。
 
 不是孩子缺乏紀律。是我們為他們建立的系統缺乏讓努力值得持續的基本心理機制。
+
+
+</div>

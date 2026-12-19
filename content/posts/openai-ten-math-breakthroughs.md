@@ -10,6 +10,7 @@ tags:
 summary: "AI solves 10 long-open math problems."
 description: "OpenAI Astra model solves 10 open problems in mathematics and theoretical computer science, from sphere packing to Ramsey numbers."
 images: ["/images/og/openai-ten-math-breakthroughs.png"]
+videoDuration: "PT4M31S"
 ---
 
 ## When AI Does Math

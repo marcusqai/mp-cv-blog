@@ -10,6 +10,7 @@ tags:
 summary: "US certification guide for hybrid grills."
 description: "A guide to US certifications for gas BBQ grills with electric components (LED, motor, ignition): ANSI Z21, UL, NEC, Prop 65, FCC and NFPA."
 images: ["/images/og/gas-electric-grill-us-certifications.png"]
+videoDuration: "PT3M56S"
 ---
 
 ## The Hybrid Challenge
@@ -227,6 +228,8 @@ NEC 2023 Section 210.8(F): All outdoor outlets on circuits ≤150V to ground and
 
 ---
 
+<div lang="zh-Hant">
+
 ## 燃氣+電動燒烤爐：美國認證指南
 
 ## 混合電器的挑戰
@@ -414,3 +417,6 @@ NEC 2023第210.8(F)條：所有≤150V對地、≤50A的戶外插座需要GFCI�
 - FCC Part 15: Radio Frequency Devices
 - California Proposition 65: Safe Drinking Water and Toxic Enforcement Act
 - CPSC: Consumer Product Safety Commission
+
+
+</div>

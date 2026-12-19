@@ -9,6 +9,7 @@ tags:
 summary: "AI era career bankruptcy strategy"
 description: "Harvard Business School career framework: Career Balance Sheet for AI-era strategic career design and management."
 images: ["/images/og/ai-era-career-bankruptcy-hbs.png"]
+videoDuration: "PT6M5S"
 ---
 
 ## Career Bankruptcy in the AI Era: Harvard Business School's New Generation Career Studies
@@ -307,6 +308,8 @@ Three critical capabilities for the AI era:
 
 ---
 
+<div lang="zh-Hant">
+
 ## AI時代的職涯破產：哈佛商學院新世代生涯課
 
 *深度研究報告 | 基於天下雜誌出版《哈佛商學院 新世代生涯學》*
@@ -600,3 +603,6 @@ AI時代三項關鍵能力：
 ---
 
 *當AI正在重塑就業市場的遊戲規則，你會主動管理自己的職涯資產——還是等到發現自己已經破產？*
+
+
+</div>

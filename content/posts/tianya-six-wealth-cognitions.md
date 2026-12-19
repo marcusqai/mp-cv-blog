@@ -10,6 +10,7 @@ tags:
 summary: "Six wealth cognitions, fact-checked."
 description: "A deep fact-check of six wealth cognitions from a viral Tianya post, cross-referenced with academic research from Naval Ravikant to Walter Mischel."
 images: ["/images/og/tianya-six-wealth-cognitions.png"]
+videoDuration: "PT3M11S"
 ---
 
 ## The Post That Won't Die
@@ -115,6 +116,8 @@ But does this claim hold up against academic research? Let's fact-check all six 
 *What cognitive shifts have changed your relationship with money?*
 
 ---
+
+<div lang="zh-Hant">
 
 ## 天涯神貼：六個賺錢認知 — 事實查核
 
@@ -231,3 +234,6 @@ But does this claim hold up against academic research? Let's fact-check all six 
 - Blasi, Freeman & Kruse, "The Citizen's Share" (2013)
 - Sima Qian, "Records of the Grand Historian" (史記)
 - Bilibili Video: BV1sqVZ6gEo1 (天涯神貼-最後的樓主)
+
+
+</div>

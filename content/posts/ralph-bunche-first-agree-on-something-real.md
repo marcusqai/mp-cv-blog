@@ -11,6 +11,7 @@ description: "In 1949 Ralph Bunche opened the Rhodes armistice talks by defining
 slug: "ralph-bunche-first-agree-on-something-real"
 video: "/videos/ralph-bunche-first-agree-on-something-real.mp4"
 images: ["/images/og/ralph-bunche-first-agree-on-something-real.png"]
+videoDuration: "PT5M4S"
 ---
 
 ## Ralph Bunche: First, Agree on Something Real
@@ -45,6 +46,8 @@ A limited, honestly bounded agreement is still progress. Define the scope first,
 
 ---
 
+<div lang="zh-Hant">
+
 ## 本奇：先達成一項真實的協議
 
 一九四九年一月十三日，埃及與以色列的停戰談判代表在希臘羅德島展開會談。主持開場的是聯合國代理調停員拉爾夫・本奇。這不是一場已經知道結局的慶功會。美國外交史料保存的開場發言顯示，他先界定談判的範圍：這裡不是和平會議，也不預期一次解決複雜的政治問題，而是尋找落實安全理事會決議的停戰辦法。
@@ -78,3 +81,6 @@ A limited, honestly bounded agreement is still progress. Define the scope first,
 ---
 
 *資料來源：美國外交史料一九四九年一月十三日開場發言紀錄、二月二十四日總統公開聲明、埃及與以色列全面停戰協議全文（Yale 保存文本）。史料核讀日期：2026-11-19。*
+
+
+</div>

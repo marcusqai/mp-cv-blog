@@ -9,6 +9,7 @@ tags:
 summary: "20 minutes to rewire your brain."
 description: "Neuroscience shows exercise changes brain chemistry, structure and function — a practical guide to movement for focus, mood and cognition."
 images: ["/images/og/exercise-changes-brain-neuroscience.png"]
+videoDuration: "PT5M17S"
 ---
 
 ## The Paradox Nobody Talks About
@@ -163,6 +164,8 @@ Your brain does not need more inspiration. It needs 20 minutes of movement.
 
 ---
 
+<div lang="zh-Hant">
+
 ## 運動改變大腦：神經科學怎麼說，以及今天如何開始
 
 ### 沒人談論的悖論
@@ -292,3 +295,6 @@ BDNF 做三件事：
 ---
 
 *接下來 10 分鐘，你能做的最小運動是什麼？*
+
+
+</div>

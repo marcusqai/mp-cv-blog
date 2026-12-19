@@ -9,6 +9,8 @@ tags:
 summary: "How Ray Dalio built a culture of radical transparency at Bridgewater."
 description: "Ray Dalio recorded every meeting at Bridgewater Associates and made them accessible to all employees, creating a unique culture of idea meritocracy."
 images: ["/images/og/ray-dalio-radical-transparency.png"]
+canonicalURL: "https://about.marcuspoon.eu.org/posts/ray-dalio-transparency-challenge-ideas-safely/"
+videoDuration: "PT4M29S"
 ---
 
 Ray Dalio, the founder of Bridgewater Associates — the world's largest hedge fund — did something most CEOs would never dare to do: **he recorded nearly every meeting in the company.**

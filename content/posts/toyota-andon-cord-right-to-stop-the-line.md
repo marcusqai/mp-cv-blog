@@ -12,6 +12,7 @@ description: "Toyota's andon cord gives every worker the right to stop the line 
 slug: "toyota-andon-cord-right-to-stop-the-line"
 video: "/videos/toyota-andon-cord-right-to-stop-the-line.mp4"
 images: ["/images/og/toyota-andon-cord-right-to-stop-the-line.png"]
+videoDuration: "PT5M4S"
 ---
 
 ## Toyota's Andon Cord: The Right to Stop the Line
@@ -37,6 +38,8 @@ What a leader truly builds is not an environment that "never makes mistakes", bu
 
 ---
 
+<div lang="zh-Hant">
+
 ## 豐田的「停線權」：讓問題浮上檯面
 
 在豐田的生產線上，拉動安燈繩並不是犯錯者的告解儀式，而是一項每位員工都能使用的品質工具。當工人發現零件不合、工序異常，或擔心產品可能有瑕疵時，可以拉下安燈繩，讓主管與支援人員立即到場協助。若問題無法在節拍時間內排除，生產線便可能暫停，避免缺陷繼續流向下一站。
@@ -61,3 +64,6 @@ What a leader truly builds is not an environment that "never makes mistakes", bu
 ---
 
 *資料來源：每日管理故事系列，2026-12-19。*
+
+
+</div>

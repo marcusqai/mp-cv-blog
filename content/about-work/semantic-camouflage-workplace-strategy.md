@@ -10,6 +10,7 @@ tags:
 summary: "Word games that build real power"
 description: "How semantic camouflage in geopolitics reveals workplace strategies for defining value and building influence."
 images: ["/images/og/semantic-camouflage-workplace-strategy.png"]
+videoDuration: "PT3M9S"
 ---
 
 ## English Version
@@ -139,6 +140,8 @@ The same principle applies to your career. It is not the person who works the mo
 
 ---
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 ## 背景
@@ -263,3 +266,6 @@ Finance730 頻道的一期節目邀請了兩位香港知名人士進行討論：
 三種不同策略。一個核心原則：控制敘事，就控制咗現實。
 
 同樣嘅原則適用於你嘅職業生涯。贏嘅唔係做得最多嘅人。係最懂得定義自己價值嘅人。
+
+
+</div>

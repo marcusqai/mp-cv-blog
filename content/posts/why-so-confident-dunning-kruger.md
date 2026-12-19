@@ -151,6 +151,8 @@ One of psychology's most robust findings: males consistently rate their intellig
 
 ---
 
+<div lang="zh-Hant">
+
 ## 為啥他們能那麼自信？—— 中國網路文化中的鄧寧-克魯格效應
 
 ## 打破網路的那句話
@@ -299,3 +301,6 @@ AI聊天機器人的諂媚傾向——即使用戶錯了也同意——正在成
 - Reilly, D. et al. (2022). "Male Hubris, Female Humility." Frontiers in Psychology
 - Kahneman, D. (2011). Thinking, Fast and Slow
 - Bilibili Video: BV1TqVN68Eir by 安森垚
+
+
+</div>

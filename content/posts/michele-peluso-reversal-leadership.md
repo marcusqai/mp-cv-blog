@@ -11,6 +11,7 @@ summary: "How trust turns troubled teams around."
 description: "Michèle Peluso's cross-industry career offers a practical framework for reversal leadership: restore trust, surface risk, remove obstacles and move on."
 slug: "michele-peluso-reversal-leadership"
 images: ["/images/og/michele-peluso-reversal-leadership.png"]
+videoDuration: "PT4M35S"
 ---
 
 > Real leadership is not making every problem look small. It is helping a team face reality honestly and move forward together.

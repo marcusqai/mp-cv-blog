@@ -9,6 +9,7 @@ tags:
 summary: "Understanding how quality costs break down into Prevention, Appraisal, and Failure—and why investing in prevention yields the highest ROI. 理解品質成本如何分解為預防、鑑定與失敗三大類——以及為何預防投資能帶來最高的投資報酬率。"
 description: "Understanding how quality costs break down into Prevention, Appraisal, and Failure—and why investing in prevention yields the highest ROI. 理解品質成本如何分解為預防..."
 images: ["/images/og/cost-of-quality-paf-framework.png"]
+videoDuration: "PT47S"
 ---
 
 ![PAF Cost of Quality Framework / PAF 品質成本框架](/images/paf-cost-of-quality.jpg)
@@ -22,6 +23,8 @@ In the intersection of quality management and supply chain operations, there lie
 This classic perspective helps managers connect "quality" directly with "financial performance."
 
 ---
+
+<div lang="zh-Hant">
 
 ## 🇨🇳 中文版
 
@@ -242,3 +245,6 @@ Applying this model to supply chain transforms the manager role:
 ---
 
 *How do you balance prevention investment against inspection costs in your supply chain? 您如何在供應鏈中平衡預防投資與檢驗成本？*
+
+
+</div>

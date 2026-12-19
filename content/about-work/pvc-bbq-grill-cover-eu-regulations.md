@@ -10,6 +10,7 @@ tags:
 summary: "How EU REACH restrictions on PVC are reshaping the outdoor cover market."
 description: "EU rules for PVC BBQ grill covers: lead and phthalate restrictions, REACH compliance, and the shift toward safer alternative materials."
 images: ["/images/og/pvc-bbq-grill-cover-eu-regulations.png"]
+videoDuration: "PT9M35S"
 ---
 
 {{< video src="/videos/pvc-bbq-grill-cover-eu-regulations.mp4" >}}

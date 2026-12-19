@@ -10,6 +10,7 @@ tags:
 summary: "Chad Jackson's research reveals that 45% of engineering transformation obstacles come from emotional resistance, not technical gaps, fundamentally reshaping how quality leaders should approach change."
 description: "Chad Jackson's Resistance Paradox research: why human resistance, not technology, is the main barrier to engineering and quality transformation."
 images: ["/images/og/the-resistance-paradox-engineering-transformation.png"]
+videoDuration: "PT5M52S"
 ---
 
 ## English Version
@@ -181,6 +182,8 @@ This is not a soft skill. It is a strategic capability. And it is the one that s
 
 <hr>
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 在工程與品質管理的世界裡，我們傾向相信：只要設計出更好的流程、建立更穩健的系統、採用更優秀的技術，成果自然會隨之而來。我們在技術卓越上投入大量資源：統計模型、檢驗流程、PLM 平台、MBSE 框架、供應商評分卡。我們將組織轉型視為一個可以用正確規格解決的工程問題。
@@ -345,3 +348,6 @@ MBSE 要求幾十年來一直在孤立中工作的工程師突然分享他們的
 ---
 
 *您在品質舉措中遇到了什麼抵抗？您是如何駕馭它的？*
+
+
+</div>

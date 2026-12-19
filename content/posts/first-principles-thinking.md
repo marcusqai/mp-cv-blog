@@ -10,6 +10,7 @@ tags:
 summary: "First principles: from Aristotle to Musk."
 description: "How first principles thinking drives breakthrough innovation — from Aristotle's archai to Musk's $80/kWh battery, and the traps that block most people."
 images: ["/images/og/first-principles-thinking.png"]
+canonicalURL: "https://about.marcuspoon.eu.org/about-work/first-principles-at-work/"
 ---
 
 ## The 2,400-Year-Old Idea That Built SpaceX
@@ -100,6 +101,8 @@ First principles is not a universal solution:
 *What first principle would you start from if you were rebuilding your work today?*
 
 ---
+
+<div lang="zh-Hant">
 
 ## 第一性原理思維：穿透表象，直達本質
 
@@ -201,3 +204,6 @@ Kahneman 的研究顯示，系統一處理 96% 的決策。我們默認使用模
 - Kahneman, D. (2011). "Thinking, Fast and Slow"
 - Philip Anderson (1972). "More is Different"
 - Bilibili Video: BV1dyXqBaETY by 認知進化的Eleven
+
+
+</div>

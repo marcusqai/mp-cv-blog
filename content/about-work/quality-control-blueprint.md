@@ -8,6 +8,7 @@ categories: ["about-work"]
 ShowToc: true
 TocOpen: true
 images: ["/images/og/quality-control-blueprint.png"]
+videoDuration: "PT6M27S"
 ---
 
 ## English Version
@@ -124,6 +125,8 @@ By controlling your inputs and enforcing true random sampling in the field, you 
 
 <hr>
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 ### 1. 定義可接受品質水平（AQL）
@@ -233,3 +236,6 @@ By controlling your inputs and enforcing true random sampling in the field, you 
 ---
 
 *This article is part of our Quality Management series. Watch the English slideshow video at the top, or use the Chinese version below. The speaker icon (🔊) in the post header links to the English learning version.*
+
+
+</div>

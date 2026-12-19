@@ -2,11 +2,13 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 {{- $robotsNoIndex := .Params.robotsNoIndex | default false -}}
+{{- $robotsNoFollow := false -}}
 {{- if or (eq .Kind "taxonomy") (eq .Kind "term") -}}{{- $robotsNoIndex = true -}}{{- end -}}
+{{- if eq .Kind "404" -}}{{- $robotsNoIndex = true -}}{{- $robotsNoFollow = true -}}{{- end -}}
 {{- if and (ne $robotsNoIndex true) (or hugo.IsProduction (eq site.Params.env "production")) }}
 <meta name="robots" content="index, follow">
 {{- else }}
-<meta name="robots" content="noindex, follow">
+<meta name="robots" content="noindex, {{ if $robotsNoFollow }}nofollow{{ else }}follow{{ end }}">
 {{- end }}
 
 {{- /* Title */}}

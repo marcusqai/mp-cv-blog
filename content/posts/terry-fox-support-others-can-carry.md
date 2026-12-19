@@ -11,6 +11,7 @@ description: "Terry Fox ran 143 days and 5,373 km before cancer stopped him. The
 slug: "terry-fox-support-others-can-carry"
 video: "/videos/terry-fox-support-others-can-carry.mp4"
 images: ["/images/og/terry-fox-support-others-can-carry.png"]
+videoDuration: "PT4M33S"
 ---
 
 ## Terry Fox: The Man Who Stopped, and the People Who Carried On
@@ -47,6 +48,8 @@ Support is not always an instruction to keep going. Sometimes it is taking over 
 
 ---
 
+<div lang="zh-Hant">
+
 ## 福克斯：停下來的人，與接下去的人
 
 一九八零年四月十二日，加拿大青年泰瑞・福克斯在紐芬蘭聖約翰斯，把義肢的腳浸入大西洋，然後開始長跑。他曾因癌症失去右腿。這不是一場有終點獎牌的競賽，而是為癌症研究籌款的行動。
@@ -82,3 +85,6 @@ Support is not always an instruction to keep going. Sometimes it is taking over 
 ---
 
 *資料來源：加拿大公園管理局 Terry Fox 人物介紹、Terry Fox 基金會史實年表。史料核讀日期：2026-11-20。事件年份：1980–1981。*
+
+
+</div>

@@ -241,6 +241,8 @@ Every feature iterated from the same first principle. No feature was added becau
 
 ---
 
+<div lang="zh-Hant">
+
 ## 第一性原理應用於工作：從亞里士多德到你的週一早會
 
 ## 你下次會議中的 54,000 美元問題
@@ -481,3 +483,6 @@ Philip Anderson 的「多即不同」（1972年）：複雜系統具有不能從
 - Kahneman, D. (2011). "Thinking, Fast and Slow"
 - Philip Anderson (1972). "More is Different"
 - Bilibili Video: BV1dyXqBaETY by 認知進化的Eleven
+
+
+</div>

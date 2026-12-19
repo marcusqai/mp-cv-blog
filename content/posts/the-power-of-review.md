@@ -9,6 +9,7 @@ tags:
 summary: "Review turns experience into growth."
 description: "A guide to the review methodology: the U-shaped learning cycle, five misconceptions, practical templates and a 30-day habit plan for work and life."
 images: ["/images/og/the-power-of-review.png"]
+videoDuration: "PT3M55S"
 ---
 
 ## The Power of Review: Turning Experience into Ability
@@ -244,6 +245,8 @@ Review is not a talent. It is a trainable skill. The key is consistency: review 
 
 ---
 
+<div lang="zh-Hant">
+
 ## 覆盤的力量：把經驗轉化為能力
 
 為什麼有些人成長迅速，而有些人原地踏步多年，重複做同樣的工作？答案在於一種能力：覆盤的能力。
@@ -474,3 +477,6 @@ Review is not a talent. It is a trainable skill. The key is consistency: review 
 覆盤不是天賦，是可以訓練的技能。關鍵在於堅持：每天覆盤一點點，讓每一段經歷都成為成長的養分。
 
 *這一週，有哪段經歷值得你做一次深入的覆盤？*
+
+
+</div>

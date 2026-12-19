@@ -9,6 +9,7 @@ tags:
 summary: "Speak with clarity, logic, and impact."
 description: "A guide to structured expression: pyramid principles, seven frameworks (PREP, STAR, FABE, SCQA, AIDA, SPIN, GPEC), templates and a 30-day plan."
 images: ["/images/og/structured-expression-art.png"]
+videoDuration: "PT3M13S"
 ---
 
 ## Structured Expression: The Art of Speaking to the Point
@@ -238,6 +239,8 @@ Structured expression is not a talent. It is a trainable skill. Before every com
 
 ---
 
+<div lang="zh-Hant">
+
 ## 結構化表達：把話說到點子上的藝術
 
 當領導說「說重點」的時候，你還在囉嗦嗎？在資訊過載的時代，清晰簡潔地表達自己的觀點，不僅是一項加分技能，更是一種競爭優勢。
@@ -462,3 +465,6 @@ SPIN 提問：
 結構化表達不是天賦，是可以訓練的技能。每次開口前，花兩分鐘先想好你的結論是什麼。這個簡單的習慣會徹底改變別人對你的看法和回應。
 
 *這一週，有哪次溝通場景如果用結構化表達可以做得更好？*
+
+
+</div>

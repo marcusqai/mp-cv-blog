@@ -12,6 +12,7 @@ description: "United 232 lost all three hydraulic systems after a fan disk faile
 slug: "united-232-three-checks-one-blind-spot"
 video: "/videos/united-232-three-checks-one-blind-spot.mp4"
 images: ["/images/og/united-232-three-checks-one-blind-spot.png"]
+videoDuration: "PT5M20S"
 ---
 
 ## United 232: When Three Checks Share One Blind Spot
@@ -71,6 +72,8 @@ This is a management lesson drawn from the accident, not a finding of the invest
 Redundancy counts viewpoints, not signatures. Three identical checks are one check performed three times, and a failure that defeats one will defeat all three. Before you add the fourth inspector, change what the first three are able to see.
 
 ---
+
+<div lang="zh-Hant">
 
 ## 聯合航空 232 號班機：三道檢查共用同一個盲點
 
@@ -133,3 +136,6 @@ Redundancy counts viewpoints, not signatures. Three identical checks are one che
 *你的第三道檢查，實際上為前兩道增加了甚麼？*
 
 *資料來源：美國國家運輸安全委員會《Aircraft Accident Report: United Airlines Flight 232》(NTSB/AAR-90/06, 1990 年 11 月)；NTSB 事故編號 DCA89MA063。史料核讀日期：2026-12-06。事故日期：1989 年 7 月 19 日。*
+
+
+</div>

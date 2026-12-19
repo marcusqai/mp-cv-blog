@@ -10,6 +10,7 @@ tags:
 summary: "Deep analysis and fact-check of 20 high-ROI life habits from a viral post."
 description: "Complete breakdown of 20 habits for life improvement with fact checks, expert commentary, and practical applications for professional work."
 images: ["/images/og/20-habits-roi-life-analysis.png"]
+videoDuration: "PT6M24S"
 ---
 
 **Source:** 天涯神貼精華 (Tianya Legends) — Episode 947
@@ -529,6 +530,8 @@ Feedback: Boss feedback → Self-Improvement → Error Logging → MEMORY.md
 
 ---
 
+<div lang="zh-Hant">
+
 # Part II — Chinese Version (中文版本)
 
 ## 習慣 1：建立極度的信息過濾比例（剔除 99% 無效信息）
@@ -1008,3 +1011,6 @@ Feedback: Boss feedback → Self-Improvement → Error Logging → MEMORY.md
 ---
 
 *報告完成 | 小 S 整理，2026-06-07 17:00 HK*
+
+
+</div>

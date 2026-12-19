@@ -10,6 +10,7 @@ tags:
 summary: "Why modern comfort kills ambition and how to rebuild earning motivation."
 description: "How cheap entertainment creates painless poverty, hijacks dopamine reward circuits and builds a learned helplessness trap — plus steps to rebuild drive."
 images: ["/images/og/dopamine-hijack-motivation-crisis.png"]
+videoDuration: "PT4M18S"
 ---
 
 ## The Paradox of Modern Poverty

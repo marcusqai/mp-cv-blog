@@ -9,6 +9,7 @@ tags:
 summary: "A journey through the evolution of quality management - from craftsmanship to global supply chain collaboration."
 description: "A bilingual journey through the evolution of quality management - from craftsmanship to global supply chain collaboration."
 images: ["/images/og/evolution-of-quality-management.png"]
+videoDuration: "PT2M58S"
 ---
 
 ## English Version
@@ -47,6 +48,8 @@ From the art of fingertips to the science of data, to the philosophy of supply c
 
 ---
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 ### 品質管理的演進：從工匠時代到全球供應鏈
@@ -80,3 +83,6 @@ From the art of fingertips to the science of data, to the philosophy of supply c
 ---
 
 *回首這段從單純檢驗到全球供應鏈協同的演進歷史，在您處理繁瑣的品質專案時，哪一個階段的理念最能與您當下的工作心境產生共鳴呢？*
+
+
+</div>

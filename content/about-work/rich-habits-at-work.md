@@ -266,6 +266,8 @@ You do not need to change everything at once. Start with ONE keystone habit, and
 
 ---
 
+<div lang="zh-Hant">
+
 ## 工作中的富有習慣：預測職業成功的日常儀式
 
 ## 改變一切的 5 年研究
@@ -491,3 +493,6 @@ Oaten & Chew（2006年）的研究顯示，建立一個好習慣會創造「漣�
 - Ericsson et al. (1993). Deliberate Practice
 - Lally et al. (2010). Habit Formation Timeline (UCL)
 - Bilibili Video: BV1WLVV62E4B by 1哲书咖
+
+
+</div>

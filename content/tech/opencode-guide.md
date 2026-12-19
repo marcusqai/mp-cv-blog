@@ -10,6 +10,7 @@ tags:
 summary: "Complete guide to OpenCode - open-source AI coding agent with 75+ model providers."
 description: "A guide to OpenCode: installation, configuration, custom agents, commands, skills, tools, permissions, MCP, and comparison with Claude Code and Codex."
 images: ["/images/og/opencode-guide.png"]
+videoDuration: "PT4M8S"
 ---
 
 
@@ -957,6 +958,8 @@ Plan          # Read-only
 *Have you tried OpenCode yet? What model provider do you prefer for AI coding?*
 
 ---
+
+<div lang="zh-Hant">
 
 ## 中文版
 
@@ -1986,3 +1989,6 @@ $1, $2, $3       → 定位參數
 ---
 
 本文檔基於 Rick Hau 的 OpenCode 教學影片（2026-06-05）及官方文檔編制。分析時間：2026-06-09 08:52 HK版本：v1.0
+
+
+</div>

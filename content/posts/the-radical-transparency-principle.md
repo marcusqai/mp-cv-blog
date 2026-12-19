@@ -10,6 +10,8 @@ tags:
 summary: "Ray Dalio recorded every meeting at Bridgewater so every employee could hear top-level decisions. Radical transparency built a $150 billion empire."
 description: "Ray Dalio made every meeting accessible to every employee. Radical transparency and idea meritocracy became the foundation of Bridgewater's success."
 images: ["/images/og/the-radical-transparency-principle.png"]
+canonicalURL: "https://about.marcuspoon.eu.org/posts/ray-dalio-transparency-challenge-ideas-safely/"
+videoDuration: "PT2M7S"
 ---
 
 In the world of finance, secrets are currency. Information is power. And power is closely guarded.

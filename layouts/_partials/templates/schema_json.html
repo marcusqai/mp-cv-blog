@@ -20,42 +20,6 @@
   ]
 }
 </script>
-
-{{- else if (eq .Section "cv") }}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Marcus Poon",
-  "jobTitle": "APAC Supplier Quality & Operations Leader",
-  "description": "Over 20 years of management experience in supplier quality transformation, manufacturing relocation, and testing laboratory development across the APAC region.",
-  "email": "mail@marcuspoon.eu.org",
-  "url": {{ .Permalink }},
-  "knowsAbout": [
-    "Supplier Quality Management",
-    "Manufacturing Transfer & Relocation",
-    "Test Laboratory Development",
-    "ASTM Standards",
-    "AI-Driven Data Analysis",
-    "Vendor Audit & Scorecard",
-    "Quality Transformation",
-    "Reliability Testing",
-    "Gas Appliances",
-    "Supplier Development"
-  ],
-  "knowsLanguage": ["English", "Cantonese", "Mandarin"],
-  "workLocation": [
-    {"@type": "Place", "name": "Hong Kong"},
-    {"@type": "Place", "name": "Mainland China"},
-    {"@type": "Place", "name": "Taiwan"},
-    {"@type": "Place", "name": "Thailand"},
-    {"@type": "Place", "name": "Vietnam"},
-    {"@type": "Place", "name": "Malaysia"},
-    {"@type": "Place", "name": "Indonesia"}
-  ]
-}
-</script>
-
 {{- else if (or .IsPage .IsSection) }}
 {{/* BreadcrumbList */}}
 {{- $url := replace .Parent.Permalink ( printf "%s" site.Home.Permalink) "" }}
@@ -159,6 +123,25 @@
   }
 }
 </script>
+{{- /* VideoObject for English Learning Videos */ -}}
+{{- $vslug := .File.ContentBaseName -}}
+{{- $vfile := printf "static/videos/%s.mp4" $vslug -}}
+{{- $vthumbFile := printf "static/images/video-thumbs/%s.jpg" $vslug -}}
+{{- if and (fileExists $vfile) .Params.videoDuration (fileExists $vthumbFile) }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": {{ printf "%s — English Learning Video" .Title | jsonify | safeJS }},
+  "description": {{ with .Description }}{{ . | plainify | jsonify | safeJS }}{{ else }}{{ .Summary | plainify | jsonify | safeJS }}{{ end }},
+  "thumbnailUrl": {{ printf "%s/images/video-thumbs/%s.jpg" (strings.TrimSuffix "/" site.BaseURL) $vslug | jsonify | safeJS }},
+  "uploadDate": {{ .PublishDate.Format "2006-01-02T15:04:05-07:00" | jsonify | safeJS }},
+  "duration": {{ .Params.videoDuration | jsonify | safeJS }},
+  "contentUrl": {{ printf "%s/videos/%s.mp4" (strings.TrimSuffix "/" site.BaseURL) $vslug | jsonify | safeJS }},
+  "inLanguage": "en"
+}
+</script>
+{{- end -}}
 {{- end }}{{/* .IsPage end */}}
 
 {{- end -}}

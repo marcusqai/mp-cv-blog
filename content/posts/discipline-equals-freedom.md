@@ -9,6 +9,7 @@ tags:
 summary: "Discipline is not the enemy of freedom. It is the foundation of it."
 description: "Jocko Willink's philosophy on why a strict morning routine, automated systems and daily habits free you to focus on what matters most."
 images: ["/images/og/discipline-equals-freedom.png"]
+videoDuration: "PT1M29S"
 ---
 
 Most people think discipline and freedom are opposites. They imagine that if they could just break free from routines, schedules, and obligations, they would finally be "free" to do whatever they want.

@@ -10,6 +10,7 @@ tags:
 summary: "How a Rust-native browser automation CLI gives AI agents the ability to see, click, and interact with any website."
 description: "How Agent-Browser turns AI agents from text-only assistants into full web automation tools, with practical examples from real deployments."
 images: ["/images/og/agent-browser-ai-agent-web.png"]
+videoDuration: "PT1M3S"
 ---
 
 ## The Problem: AI Agents That Can Only Read Text

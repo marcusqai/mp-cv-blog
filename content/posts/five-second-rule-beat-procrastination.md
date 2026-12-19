@@ -9,6 +9,7 @@ tags:
 summary: "5 seconds to beat procrastination."
 description: "Mel Robbins' 5 Second Rule uses neuroscience to overcome procrastination. A simple countdown that transforms how you act in life and work."
 images: ["/images/og/five-second-rule-beat-procrastination.png"]
+videoDuration: "PT4M41S"
 ---
 
 ## The Moment Everything Changes
@@ -130,6 +131,8 @@ Every time you use the 5 Second Rule successfully, you strengthen the prefrontal
 
 ---
 
+<div lang="zh-Hant">
+
 ## 五秒法則：一個簡單倒數如何戰勝拖延
 
 ### 改變一切的瞬間
@@ -239,3 +242,6 @@ MindLAB 神經科學中心的研究將拖延定義為「杏仁核-前額葉衝�
 ---
 
 *上一次五秒鐘改變你一天走向，是什麼時候？*
+
+
+</div>

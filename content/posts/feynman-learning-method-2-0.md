@@ -9,6 +9,7 @@ tags:
 summary: "Feynman Method 2.0 with AI prompts."
 description: "How to upgrade Richard Feynman's classic 4-step learning technique with AI tools and prompt engineering for faster, deeper learning."
 images: ["/images/og/feynman-learning-method-2-0.png"]
+videoDuration: "PT3M30S"
 ---
 
 ## The Simplest Test of Understanding
@@ -103,6 +104,8 @@ For complete topic mastery, ask for a structured 7-day plan: foundation concepts
 *What concept will you teach yourself today?*
 
 ---
+
+<div lang="zh-Hant">
 
 ## 費曼學習法 2.0：用 AI 更快學會任何內容
 
@@ -205,3 +208,6 @@ For complete topic mastery, ask for a structured 7-day plan: foundation concepts
 - Bargh, J. & Schul, E. "On the Cognitive Mediation of Learning" (1980)
 - Learning Pyramid Model — National Training Laboratories
 - Bilibili Video: 月小小吖 — "費曼學習法2.0" (2026)
+
+
+</div>

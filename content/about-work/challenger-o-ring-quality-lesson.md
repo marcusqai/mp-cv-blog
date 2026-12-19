@@ -10,6 +10,7 @@ tags:
 summary: "The 1986 Challenger disaster reveals four timeless lessons about quality management that every organization should heed."
 description: "The Challenger disaster began with a faulty O-ring costing under a dollar. Four quality management lessons from one of history's costliest failures."
 images: ["/images/og/challenger-o-ring-quality-lesson.png"]
+videoDuration: "PT3M29S"
 ---
 
 On January 28, 1986, the Space Shuttle Challenger exploded 73 seconds after liftoff, killing all seven crew members. The accident investigation revealed that the catastrophe was not caused by a complex computer system failure or a design flaw in the advanced engines. It was caused by a component so small and inexpensive that most people would never notice it — an O-ring seal.

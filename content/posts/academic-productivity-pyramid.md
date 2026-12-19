@@ -9,6 +9,7 @@ tags:
 summary: "A pyramid infographic reveals how much real writing survives the week for academics — from zero minutes in the abyss to three hours at the serene peak."
 description: "An academic productivity pyramid shows how much focused writing time survives each week — from the inbox avalanche to the protected writing block."
 images: ["/images/og/academic-productivity-pyramid.png"]
+videoDuration: "PT3M3S"
 ---
 
 There is a viral infographic that circulates among academics every few months. It is called the **"Pyramid of Academic Writing Time,"** and it is simultaneously hilarious and devastating.

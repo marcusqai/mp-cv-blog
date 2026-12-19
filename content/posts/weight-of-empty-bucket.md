@@ -9,6 +9,7 @@ tags:
 summary: "Put down the empty bucket and let your arms finally rest."
 description: "A production manager reveals how carrying empty buckets all day exhausts workers — a lesson on cognitive load, emotional baggage and letting go."
 images: ["/images/og/weight-of-empty-bucket.png"]
+videoDuration: "PT4M58S"
 ---
 
 ## The Weight of an Empty Bucket
@@ -51,6 +52,8 @@ The workers suddenly understood. Once they learned to put down the empty buckets
 
 ---
 
+<div lang="zh-Hant">
+
 ## 空桶的重量
 
 一位年輕的生產經理注意到，工廠裡負責搬運原料的工人們總是抱怨工作過於勞累，且工作效率日漸低下。經理仔細觀察後發現，工人們在把原料倒入反應爐後，依然習慣性地提著那個**空桶**在廠區裡走來走去，直到下一次裝料。
@@ -88,3 +91,6 @@ The workers suddenly understood. Once they learned to put down the empty buckets
 ---
 
 *你今天還提著哪個空桶？*
+
+
+</div>

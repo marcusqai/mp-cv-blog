@@ -15,8 +15,11 @@ description: "英特爾從記憶體轉向微處理器的關鍵決策，以及葛
 slug: "andy-grove-only-paranoid-survive"
 video: "/videos/andy-grove-only-paranoid-survive.mp4"
 images: ["/images/og/andy-grove-only-paranoid-survive.png"]
+videoDuration: "PT3M27S"
 ---
 
+
+<div lang="zh-Hant">
 
 ## 管理故事：安迪・葛洛夫與「只有偏執狂才能生存」
 
@@ -37,6 +40,8 @@ images: ["/images/og/andy-grove-only-paranoid-survive.png"]
 ## 結語
 
 英特爾的轉型不是單純追逐新潮流，而是承認舊優勢已不再足以保障未來。管理者的勇氣，有時不是守住曾經成功的道路，而是親手為組織打開新的出口。
+
+</div>
 
 ---
 

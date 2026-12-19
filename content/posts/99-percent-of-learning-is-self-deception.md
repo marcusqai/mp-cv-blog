@@ -10,6 +10,7 @@ tags:
 summary: "Why 16 years of schooling may have taught you nothing real."
 description: "A deep analysis of the book 'Learn How to Learn' by Liu Lan - why 99% of conventional learning is self-deception, and what actually works."
 images: ["/images/og/99-percent-of-learning-is-self-deception.png"]
+videoDuration: "PT4M15S"
 ---
 
 ## The Uncomfortable Truth: Your "Hard Work" May Be an Illusion
@@ -105,6 +106,8 @@ This is not just theory - educational psychology calls it the **Protege Effect**
 
 ---
 
+<div lang="zh-Hant">
+
 ## 令人不安的真相：你的「努力」可能只是幻覺
 
 小學六年，初中三年，高中三年，大學四年 — 整整十六年。工作之後還買過課、讀過書、收藏過無數篇「乾貨」文章。但如果我問你：這些學到的東西，有多少真正變成了你的能力？變成了你解決問題的本事？變成了你銀行卡裡的數字？你可能會沉默很久。
@@ -195,3 +198,6 @@ This is not just theory - educational psychology calls it the **Protege Effect**
 ---
 
 *你上一次學到的東西，真正改變了你的什麼行為？*
+
+
+</div>

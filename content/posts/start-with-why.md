@@ -10,6 +10,7 @@ tags:
 summary: "Great leaders communicate from the inside out — starting with Why, not What."
 description: "Simon Sinek's Golden Circle explains why Apple, Martin Luther King Jr. and the Wright Brothers inspired millions — people buy why you do it."
 images: ["/images/og/start-with-why.png"]
+videoDuration: "PT58S"
 ---
 
 Most people and organizations communicate in exactly the same way: from the outside in. They start with what they do, explain how they do it, and maybe — maybe — mention why it matters as an afterthought.

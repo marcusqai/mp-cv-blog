@@ -10,6 +10,7 @@ tags:
 summary: "Six wealth cognitions reviewed for managers."
 description: "A professional fact-check of six wealth cognitions from a viral Tianya post, examining their validity for managers and leaders through academic research."
 images: ["/images/og/tianya-six-wealth-cognitions-manager-factcheck.png"]
+canonicalURL: "https://about.marcuspoon.eu.org/posts/tianya-six-wealth-cognitions/"
 ---
 
 ## Why This Matters for Managers
@@ -151,6 +152,8 @@ However, the video implies poverty is purely a mindset problem, ignoring structu
 
 ---
 
+<div lang="zh-Hant">
+
 ## 天涯神貼：六個賺錢認知 — 管理者視角的事實查核
 
 ## 為什麼這對管理者重要
@@ -267,3 +270,6 @@ However, the video implies poverty is purely a mindset problem, ignoring structu
 - Blasi, Freeman & Kruse, "The Citizen's Share" (2013)
 - Sima Qian, "Records of the Grand Historian" (史記)
 - Bilibili Video: BV1sqVZ6gEo1 (天涯神貼-最後的樓主)
+
+
+</div>

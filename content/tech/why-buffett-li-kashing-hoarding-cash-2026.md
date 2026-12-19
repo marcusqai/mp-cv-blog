@@ -11,6 +11,7 @@ tags:
 summary: "Two of the greatest investors in history are simultaneously building record cash piles. What does this rare parallel signal mean for markets in 2026 and beyond?"
 description: "Warren Buffett holds $397.4B in cash while Li Ka-shing cashed out ~HK$1,555B. Parallel strategies, historical patterns and what it means for investors."
 images: ["/images/og/why-buffett-li-kashing-hoarding-cash-2026.png"]
+videoDuration: "PT5M10S"
 ---
 
 ## The Signal Nobody Wants to Ignore

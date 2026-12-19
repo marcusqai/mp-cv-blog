@@ -201,6 +201,8 @@ Agent Skills are lightweight, open format for extending agent capabilities. Crea
 
 ---
 
+<div lang="zh-Hant">
+
 ## 從 LLM 到 Agent Skill：理解 AI 底層邏輯
 
 ## 概念鏈
@@ -373,3 +375,6 @@ Agent Skill 是擴展 Agent 能力的輕量級開放格式。由 Anthropic 創�
 - Bilibili Video: Mark's Tech Workshop — "從 LLM 到 Agent Skill" (2026)
 - LangChain, CrewAI, AutoGen, LlamaIndex Documentation
 - OpenAI Function Calling API Reference
+
+
+</div>

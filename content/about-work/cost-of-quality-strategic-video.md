@@ -10,6 +10,8 @@ tags:
 summary: "A bilingual video presentation on the Cost of Quality — exploring Prevention, Appraisal, and Failure costs, and the 1:10:100 Quality Leverage Effect for supply chain leaders."
 description: "A bilingual executive video on Cost of Quality: the PAF framework, the 1:10:100 leverage effect, and shifting the quality function from police to coach."
 images: ["/images/og/cost-of-quality-strategic-video.png"]
+canonicalURL: "https://about.marcuspoon.eu.org/about-work/cost-of-quality-paf-framework/"
+videoDuration: "PT50S"
 ---
 
 ![Cost of Quality Strategic Video Presentation / 品質成本戰略影片演示](/videos/coq_en_v5_thumb.jpg)
@@ -59,6 +61,8 @@ This presentation is designed for **quality managers, supply chain directors, an
 
 ---
 
+<div lang="zh-Hant">
+
 ## 🇨🇳 中文版
 
 <div style="text-align:center; margin: 2em 0;">
@@ -101,3 +105,6 @@ This presentation is designed for **quality managers, supply chain directors, an
 ---
 
 *Which quality investment has delivered the highest ROI in your organization — prevention, appraisal, or failure recovery?*
+
+
+</div>

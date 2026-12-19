@@ -10,6 +10,7 @@ tags:
 summary: "How Akio Toyoda saved Toyota by putting people first."
 description: "The story of Akio Toyoda, the racing driver who became CEO of the world's largest automaker, and his belief that building people comes before cars."
 images: ["/images/og/akio-toyoda-building-people-before-cars.png"]
+videoDuration: "PT4M26S"
 ---
 
 ## The Racing Driver Who Inherited a Crisis
@@ -72,6 +73,8 @@ In a world that worships disruption, Toyoda's story is a quiet revolution. He di
 
 ---
 
+<div lang="zh-Hant">
+
 ## 豐田章男：造車先造人
 
 ### 賽車手接手的危機
@@ -131,3 +134,6 @@ In a world that worships disruption, Toyoda's story is a quiet revolution. He di
 ---
 
 *如果你每週花一天在第一線，你的組織會發生什麼改變？*
+
+
+</div>

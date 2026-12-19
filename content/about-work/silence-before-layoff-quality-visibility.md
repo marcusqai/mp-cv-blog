@@ -10,6 +10,7 @@ tags:
 summary: "Why silence gets you fired first"
 description: "A director shares what determines layoff lists. It is not performance. It is silence."
 images: ["/images/og/silence-before-layoff-quality-visibility.png"]
+videoDuration: "PT3M8S"
 ---
 
 ## English Version
@@ -121,6 +122,8 @@ Because the person who is easiest to forget is the person who is easiest to let 
 
 ---
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 ## 一個沒有人想談的問題
@@ -228,3 +231,6 @@ Because the person who is easiest to forget is the person who is easiest to let 
 
 因為最容易被忘記的人，就是最容易被送走的人。
 
+
+
+</div>

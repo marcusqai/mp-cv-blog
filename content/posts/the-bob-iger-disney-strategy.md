@@ -10,6 +10,7 @@ tags:
 summary: "When Bob Iger became Disney CEO in 2005, he did the unthinkable — he bought Pixar, Marvel, and Lucasfilm instead of competing with them."
 description: "Bob Iger transformed Disney by acquiring competitors and trusting creative talent. Three lessons on leadership, competition and the power of trust."
 images: ["/images/og/the-bob-iger-disney-strategy.png"]
+videoDuration: "PT3M28S"
 ---
 
 In 2005, when Bob Iger became the chief executive of The Walt Disney Company, Disney was facing a severe crisis.

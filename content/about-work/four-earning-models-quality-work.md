@@ -10,6 +10,7 @@ tags:
 summary: "Four earning models for quality work"
 description: "Four money-making models reveal why 90% of quality workers are stuck. Learn how to upgrade from selling time to building value."
 images: ["/images/og/four-earning-models-quality-work.png"]
+videoDuration: "PT3M0S"
 ---
 
 
@@ -131,6 +132,8 @@ Ninety percent of people sell their time. The other ten percent have figured out
 
 *When does your expertise stop being a job and start being an asset?*
 
+<div lang="zh-Hant">
+
 ## 中文版
 
 ## 一個沒有人談論的問題
@@ -244,3 +247,6 @@ Ninety percent of people sell their time. The other ten percent have figured out
 ---
 
 *你的專業知識什麼時候不再是一份工作，而開始成為一項資產？*
+
+
+</div>

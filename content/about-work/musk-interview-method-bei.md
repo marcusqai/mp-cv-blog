@@ -10,6 +10,7 @@ tags:
 summary: "How Elon Musk identifies real problem-solvers through layered questioning."
 description: "Elon Musk's layered interview approach is rooted in Behavioral Event Interviewing. The method, its psychology, and how to apply it in hiring."
 images: ["/images/og/musk-interview-method-bei.png"]
+videoDuration: "PT2M18S"
 ---
 
 ## The Problem: Resume Packaging Has Broken Hiring

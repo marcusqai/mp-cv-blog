@@ -12,6 +12,7 @@ description: "Ray Dalio's extreme transparency at Bridgewater only works with re
 slug: "ray-dalio-transparency-challenge-ideas-safely"
 video: "/videos/ray-dalio-transparency-challenge-ideas-safely.mp4"
 images: ["/images/og/ray-dalio-transparency-challenge-ideas-safely.png"]
+videoDuration: "PT5M11S"
 ---
 
 ## Ray Dalio's Extreme Transparency: Making Disagreement Safe Enough to Work
@@ -40,6 +41,8 @@ Transparency works when people can challenge ideas safely, decisions are grounde
 
 ---
 
+<div lang="zh-Hant">
+
 ## 達里奧的「極度透明」：讓異議安全到足以發揮作用
 
 在橋水基金，雷・達里奧（Ray Dalio）把兩個主張推到多數組織不敢觸及的程度：極度透明與想法精英制。重要的討論會被記錄並開放查閱，員工可以直接質疑彼此的觀點，而一個論點應該按其證據與可信度來判斷，而不是按提出者的職級。公司亦建立內部工具，讓員工事後回看討論，理解一項決定是如何形成的。
@@ -67,3 +70,6 @@ Transparency works when people can challenge ideas safely, decisions are grounde
 ---
 
 *資料來源：每日管理故事系列，2026-11-23。*
+
+
+</div>

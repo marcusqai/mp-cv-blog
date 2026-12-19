@@ -9,6 +9,7 @@ tags:
 summary: "Mary Barra rebuilt GM by fixing culture, not just products."
 description: "In 2014, Mary Barra became GM CEO and faced a massive recall crisis. She chose transparency, accountability, and fundamental culture change over cover-ups."
 images: ["/images/og/mary-barra-gm-culture-transformation.png"]
+videoDuration: "PT3M29S"
 ---
 
 ## Mary Barra's Culture Transformation at General Motors
@@ -35,6 +36,8 @@ GM's reputation was restored. The company successfully transitioned to electric 
 
 ---
 
+<div lang="zh-Hant">
+
 ## Mary Barra 改造通用汽車文化
 
 🏭 2014年，Mary Barra 成為通用汽車（GM）CEO，也是全球大型車廠首位女性掌門人。上任不到一年，就碰上點火開關召回危機，影響三千萬輛車。
@@ -60,3 +63,6 @@ GM 信譽恢復，成功轉型電動車（Hummer EV、Silverado EV），Mary Bar
 ---
 
 *When was the last time you chose culture over convenience?*
+
+
+</div>

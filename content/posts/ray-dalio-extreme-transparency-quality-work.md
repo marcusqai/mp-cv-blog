@@ -10,6 +10,8 @@ tags:
 summary: "How radical transparency transforms quality management."
 description: "Ray Dalio built the world's largest hedge fund on extreme transparency. What quality professionals can learn from his radical approach to feedback."
 images: ["/images/og/ray-dalio-extreme-transparency-quality-work.png"]
+canonicalURL: "https://about.marcuspoon.eu.org/posts/ray-dalio-transparency-challenge-ideas-safely/"
+videoDuration: "PT4M9S"
 ---
 
 ## The Man Who Recorded Everything

@@ -11,6 +11,7 @@ tags:
 summary: "A bilingual compliance guide for outdoor charcoal cooking appliances targeting EMEA markets — covering GPSR, EN 1860, REACH, PFAS, food contact materials, and UKCA marking. / 針對 EMEA 市場戶外木炭烹飪設備的雙語合規指南——涵蓋 GPSR、EN 1860、REACH、PFAS、食品接觸材料及 UKCA 標記。"
 description: "A bilingual compliance roadmap for outdoor charcoal cooking equipment: GPSR, EN 1860, REACH/PFAS, food-contact rules and UKCA marking."
 images: ["/images/og/emea-outdoor-cooking-appliance-compliance-guide.png"]
+videoDuration: "PT1M8S"
 ---
 
 ## 🎬 Video Presentation
@@ -28,6 +29,8 @@ images: ["/images/og/emea-outdoor-cooking-appliance-compliance-guide.png"]
 {{< video src="/videos/emea_en_v1.mp4" >}}
 
 ---
+
+<div lang="zh-Hant">
 
 ### 🇨🇳 中文版
 
@@ -537,3 +540,6 @@ GPSR 第21條允許 QR 碼作為**補充**信息渠道——但它們**不能替
 ---
 
 *您的組織在進入新區域市場時面臨哪些合規挑戰？*
+
+
+</div>

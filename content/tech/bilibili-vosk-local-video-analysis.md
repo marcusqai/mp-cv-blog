@@ -10,6 +10,7 @@ tags:
 summary: "Local Chinese video analysis pipeline."
 description: "A self-hosted pipeline: download, transcribe with Vosk cn-0.22, analyze with an AI assistant, output PDF reports."
 images: ["/images/og/bilibili-vosk-local-video-analysis.png"]
+videoDuration: "PT3M36S"
 ---
 
 ## The Problem
