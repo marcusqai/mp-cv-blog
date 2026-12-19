@@ -10,6 +10,7 @@ tags:
 summary: "Dunning-Kruger meets Chinese internet."
 description: "An analysis of An Senyao's viral video on why ignorant people are so confident: the Dunning-Kruger Effect, the Puxinnan phenomenon and overconfidence."
 images: ["/images/og/why-so-confident-dunning-kruger.png"]
+videoDuration: "PT4M58S"
 ---
 
 ## The Question That Broke the Internet

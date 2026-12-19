@@ -11,6 +11,7 @@ summary: "First principles: from Aristotle to Musk."
 description: "How first principles thinking drives breakthrough innovation — from Aristotle's archai to Musk's $80/kWh battery, and the traps that block most people."
 images: ["/images/og/first-principles-thinking.png"]
 canonicalURL: "https://about.marcuspoon.eu.org/about-work/first-principles-at-work/"
+videoDuration: "PT5M1S"
 ---
 
 ## The 2,400-Year-Old Idea That Built SpaceX

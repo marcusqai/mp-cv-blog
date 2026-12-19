@@ -10,6 +10,7 @@ tags:
 summary: "First principles for daily work decisions."
 description: "How to apply first principles thinking at work: from decomposing project failures to rebuilding team processes, with frameworks for managers and engineers."
 images: ["/images/og/first-principles-at-work.png"]
+videoDuration: "PT4M25S"
 ---
 
 ## The $54,000 Question at Your Next Meeting

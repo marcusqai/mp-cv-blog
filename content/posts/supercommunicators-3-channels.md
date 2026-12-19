@@ -10,6 +10,7 @@ tags:
 summary: "Three channels, one master skill."
 description: "Charles Duhigg's framework for connection: practical, emotional and social conversations — and why matching the right channel matters."
 images: ["/images/og/supercommunicators-3-channels.png"]
+videoDuration: "PT4M44S"
 ---
 
 ## The Dance Nobody Taught Us
