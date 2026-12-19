@@ -1,5 +1,5 @@
 ---
-title: "The O-Ring That Killed Seven: What the Challenger Disaster Teaches Us About Quality Management"
+title: "Challenger O-Ring: Four Quality Lessons from a $1 Seal"
 date: 2026-05-14T01:05:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - organizational-culture
   - root-cause
 summary: "The 1986 Challenger disaster reveals four timeless lessons about quality management that every organization should heed."
-description: "The Challenger disaster was caused by a faulty O-ring seal costing less than one dollar. This article explores four critical quality management lessons from one of history's most expensive quality failures."
+description: "The Challenger disaster began with a faulty O-ring costing under a dollar. Four quality management lessons from one of history's costliest failures."
+images: ["/images/og/challenger-o-ring-quality-lesson.png"]
 ---
 
 On January 28, 1986, the Space Shuttle Challenger exploded 73 seconds after liftoff, killing all seven crew members. The accident investigation revealed that the catastrophe was not caused by a complex computer system failure or a design flaw in the advanced engines. It was caused by a component so small and inexpensive that most people would never notice it — an O-ring seal.

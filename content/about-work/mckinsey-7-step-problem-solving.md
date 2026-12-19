@@ -1,5 +1,5 @@
 ---
-title: "The McKinsey 7-Step Method: Structured Problem-Solving That Changes Everything"
+title: "The McKinsey 7-Step Method for Structured Problem-Solving"
 date: 2026-07-28T12:25:00+08:00
 draft: false
 tags:
@@ -7,7 +7,8 @@ tags:
   - mckinsey
   - structured-thinking
 summary: "Master McKinsey's proven 7-step framework for solving complex problems with clarity and precision."
-description: "A deep dive into McKinsey's Bulletproof Problem Solving methodology — the structured thinking approach used by top consultants to tackle the world's most challenging business problems."
+description: "A deep dive into McKinsey's Bulletproof Problem Solving: the structured thinking method top consultants use to tackle complex business problems."
+images: ["/images/og/mckinsey-7-step-problem-solving.png"]
 ---
 
 ## The Gap Between Ordinary and Exceptional

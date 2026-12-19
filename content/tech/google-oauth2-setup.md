@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up Google OAuth 2.0 for Company Internal Tools — Full Guide with Real Problems & Fixes"
+title: "Google OAuth 2.0 Setup for Internal Tools: Full Guide"
 date: 2026-05-09T17:37:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - oauth2
   - automation
 summary: "A complete guide to setting up Google OAuth 2.0 for internal tools, covering Google Cloud project creation, OAuth consent, credentials setup, and solutions to 10 real-world problems."
-description: "Step-by-step guide to Google OAuth 2.0 for company internal tools. Covers Google Cloud Console setup, OAuth consent screen, credentials, code examples, and fixes for common errors including redirect_uri_mismatch and app verification blocks."
+description: "Step-by-step Google OAuth 2.0 for internal tools: Cloud Console setup, consent screen, credentials, code examples, and fixes for common errors."
+images: ["/images/og/google-oauth2-setup.png"]
 ---
 
 # How to Set Up Google OAuth 2.0 for Company Internal Tools — Full Guide with Real Problems & Fixes

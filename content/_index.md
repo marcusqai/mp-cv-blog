@@ -1,5 +1,6 @@
 ---
-title: "Home"
+title: "Marcus Poon | Quality Professional"
+description: "Marcus Poon, APAC Supplier Quality & Operations Leader: sustainable supplier management, manufacturing transfer and quality systems."
 ---
 
 <div class="professional-quote">

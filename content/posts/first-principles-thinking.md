@@ -1,5 +1,5 @@
 ---
-title: "First Principles Thinking: Piercing Through Appearances to Reach the Essence"
+title: "First Principles Thinking: Seeing Through Appearances"
 date: 2026-06-13T20:10:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - innovation
   - mental-models
 summary: "First principles: from Aristotle to Musk."
-description: "How first principles thinking powers breakthrough innovation — from Aristotle's archai through Descartes' doubt to Elon Musk's $80/kWh battery revolution, with the three cognitive traps that block most people."
+description: "How first principles thinking drives breakthrough innovation — from Aristotle's archai to Musk's $80/kWh battery, and the traps that block most people."
+images: ["/images/og/first-principles-thinking.png"]
 ---
 
 ## The 2,400-Year-Old Idea That Built SpaceX

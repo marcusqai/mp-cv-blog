@@ -1,5 +1,5 @@
 ---
-title: "Satya Nadella and the Empathy-Led Culture Change at Microsoft"
+title: "Satya Nadella: Empathy-Led Culture Change at Microsoft"
 date: 2026-11-07T07:35:00+08:00
 draft: false
 tags:
@@ -10,6 +10,7 @@ summary: "Culture before products at Microsoft."
 description: "In 2014 Satya Nadella started with culture rather than products, making learning and empathy the centre of leadership at Microsoft."
 slug: "satya-nadella-empathy-microsoft-culture"
 video: "/videos/satya-nadella-empathy-microsoft-culture.mp4"
+images: ["/images/og/satya-nadella-empathy-microsoft-culture.png"]
 ---
 
 ## Satya Nadella and the Empathy-Led Culture Change at Microsoft

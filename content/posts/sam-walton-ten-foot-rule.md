@@ -8,6 +8,7 @@ tags:
   - organizational-culture
 summary: "A simple rule that built the worlds largest retailer."
 description: "Sam Waltons Ten-Foot Rule transformed employee engagement into retail dominance through genuine human connection."
+images: ["/images/og/sam-walton-ten-foot-rule.png"]
 ---
 
 Sam Walton, the founder of Walmart, had a deceptively simple rule that helped build the largest retailer in the world. He called it the Ten-Foot Rule.

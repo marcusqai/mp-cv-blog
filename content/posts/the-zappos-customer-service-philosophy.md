@@ -8,7 +8,8 @@ tags:
   - customer-service
   - zappos
 summary: "How Zappos founder Tony Hsieh built a billion-dollar company by believing that they were not in the shoe business — they were in the customer service business."
-description: "Three extraordinary customer service stories from Zappos prove that the best marketing is not what you say about your brand — it is what your customers say about you."
+description: "Three customer service stories from Zappos prove the best marketing is not what you say about your brand — it is what your customers say about you."
+images: ["/images/og/the-zappos-customer-service-philosophy.png"]
 ---
 
 Zappos was an online shoe retailer that became famous for one thing: not shoes, but customer service.

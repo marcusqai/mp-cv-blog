@@ -1,5 +1,5 @@
 ---
-title: "Grill-Me and Diagnose: Two AI Agent Skills That Changed How I Work"
+title: "Grill-Me and Diagnose: Two AI Skills That Changed My Work"
 date: 2026-06-09T07:45:00+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - prompt-engineering
 summary: "Two simple skills that transformed my AI agent from eager executor to disciplined engineer."
 description: "How grill-me forces alignment before execution and diagnose brings systematic debugging to AI agents, inspired by Matt Pocock and Frederick Brooks."
+images: ["/images/og/grill-me-diagnose-ai-agent-skills.png"]
 ---
 
 ## The Problem: AI Agents That Rush to Execute

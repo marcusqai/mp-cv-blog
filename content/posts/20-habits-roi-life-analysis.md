@@ -1,5 +1,5 @@
 ---
-title: "20 Habits With the Highest ROI in Life — Full Analysis & Fact Check"
+title: "20 Habits With the Highest ROI in Life — Full Analysis"
 date: 2026-06-07T17:00:00+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - reflection
 summary: "Deep analysis and fact-check of 20 high-ROI life habits from a viral post."
 description: "Complete breakdown of 20 habits for life improvement with fact checks, expert commentary, and practical applications for professional work."
+images: ["/images/og/20-habits-roi-life-analysis.png"]
 ---
 
 **Source:** 天涯神貼精華 (Tianya Legends) — Episode 947

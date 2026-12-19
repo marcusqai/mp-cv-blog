@@ -1,5 +1,5 @@
 ---
-title: "Ray Dalio's Extreme Transparency and How It Applies to Quality Work"
+title: "Ray Dalio's Extreme Transparency and Quality Work"
 date: 2026-07-17T08:40:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - management
   - organizational-culture
 summary: "How radical transparency transforms quality management."
-description: "Ray Dalio built the world's largest hedge fund on extreme transparency. Here is what quality professionals can learn from his radical approach to honest feedback and open communication."
+description: "Ray Dalio built the world's largest hedge fund on extreme transparency. What quality professionals can learn from his radical approach to feedback."
+images: ["/images/og/ray-dalio-extreme-transparency-quality-work.png"]
 ---
 
 ## The Man Who Recorded Everything

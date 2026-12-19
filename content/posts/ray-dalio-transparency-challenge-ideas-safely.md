@@ -1,5 +1,5 @@
 ---
-title: "Ray Dalio's Extreme Transparency: Making Disagreement Safe Enough to Work"
+title: "Ray Dalio: Extreme Transparency and Safe Disagreement"
 date: 2026-11-23T08:55:00+08:00
 draft: false
 tags:
@@ -11,6 +11,7 @@ summary: "Make disagreement safe, not personal."
 description: "Ray Dalio's extreme transparency at Bridgewater only works with respect, confidentiality boundaries, evidence, and leaders who answer dissent."
 slug: "ray-dalio-transparency-challenge-ideas-safely"
 video: "/videos/ray-dalio-transparency-challenge-ideas-safely.mp4"
+images: ["/images/og/ray-dalio-transparency-challenge-ideas-safely.png"]
 ---
 
 ## Ray Dalio's Extreme Transparency: Making Disagreement Safe Enough to Work

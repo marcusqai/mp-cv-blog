@@ -1,5 +1,5 @@
 ---
-title: "The Courage to Be Flawed: What Brené Brown Taught Me About Quality Leadership"
+title: "The Courage to Be Flawed: Brené Brown on Quality Leadership"
 date: 2026-05-27T08:05:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - organizational-culture
   - vulnerability
 summary: "Brené Brown discovered that the best leaders are not perfect — they are brave enough to be vulnerable. Here is what that means for quality management."
-description: "Brené Brown discovered that the best leaders are not perfect — they are brave enough to be vulnerable. Here is what that means for quality management and building a culture of trust."
+description: "Brené Brown found that the best leaders are not perfect — they are brave enough to be vulnerable. What that means for quality management and trust."
+images: ["/images/og/the-courage-to-be-flawed.png"]
 ---
 
 There is a CEO who stood in front of five hundred employees and said something that would have ended most careers.

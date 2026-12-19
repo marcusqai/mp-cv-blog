@@ -8,7 +8,8 @@ tags:
   - ansi-standards
   - ul-certification
 summary: "US certification guide for hybrid grills."
-description: "A comprehensive guide to US certifications for gas BBQ grills with electric components (LED, motor, ignition), covering ANSI Z21, UL, NEC, Prop 65, FCC, and NFPA requirements."
+description: "A guide to US certifications for gas BBQ grills with electric components (LED, motor, ignition): ANSI Z21, UL, NEC, Prop 65, FCC and NFPA."
+images: ["/images/og/gas-electric-grill-us-certifications.png"]
 ---
 
 ## The Hybrid Challenge

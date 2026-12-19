@@ -1,5 +1,5 @@
 ---
-title: "The Art of Semantic Camouflage: What Japan's Military Expansion Teaches Us About Workplace Strategy"
+title: "Semantic Camouflage: Japan's Military Lessons for Work"
 date: 2026-06-06T16:24:51+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - supplier-development
 summary: "Word games that build real power"
 description: "How semantic camouflage in geopolitics reveals workplace strategies for defining value and building influence."
+images: ["/images/og/semantic-camouflage-workplace-strategy.png"]
 ---
 
 ## English Version

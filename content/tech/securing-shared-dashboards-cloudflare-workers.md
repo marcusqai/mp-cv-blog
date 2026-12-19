@@ -8,7 +8,8 @@ tags:
   - security
   - automation
 summary: "Password-protect dashboards with Workers"
-description: "A practical guide to securing shared dashboards with Cloudflare Workers, including password gates, CAPTCHA verification, country filtering, and rate limiting."
+description: "A practical guide to securing shared dashboards with Cloudflare Workers: password gates, CAPTCHA, country filtering and rate limiting."
+images: ["/images/og/securing-shared-dashboards-cloudflare-workers.png"]
 ---
 
 ## The Problem: Sharing Dashboards Securely

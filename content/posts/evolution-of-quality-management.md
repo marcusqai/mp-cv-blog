@@ -1,5 +1,5 @@
 ---
-title: "The Evolution of Quality Management - From Craftsmanship to Global Supply Chain"
+title: "The Evolution of Quality Management: Craft to Supply Chain"
 date: 2026-05-06T23:38:00+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - supply-chain
 summary: "A journey through the evolution of quality management - from craftsmanship to global supply chain collaboration."
 description: "A bilingual journey through the evolution of quality management - from craftsmanship to global supply chain collaboration."
+images: ["/images/og/evolution-of-quality-management.png"]
 ---
 
 ## English Version

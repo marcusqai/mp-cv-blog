@@ -2,26 +2,26 @@
 title: "CV"
 description: "APAC Supplier Quality & Operations Leader with 20+ years of experience driving supplier quality transformation, manufacturing relocation, and testing laboratory development across China, Hong Kong, Taiwan, Thailand, Vietnam, Malaysia, and Indonesia."
 tags:
-  - supplier quality manager
-  - APAC quality leader
-  - manufacturing relocation
-  - vendor audit
-  - testing laboratory
-  - ASTM standards
-  - quality transformation
-  - supplier management
-  - APAC
-  - China
-  - Taiwan
-  - Thailand
-  - Malaysia
-  - Vietnam
-  - Indonesia
-  - Hong Kong
-  - gas appliances
-  - reliability testing
-  - supplier quality assurance
-  - MNC quality management
+  - supplier-quality-manager
+  - apac-quality-leader
+  - manufacturing-relocation
+  - vendor-audit
+  - testing-laboratory
+  - astm-standards
+  - quality-transformation
+  - supplier-management
+  - apac
+  - china
+  - taiwan
+  - thailand
+  - malaysia
+  - vietnam
+  - indonesia
+  - hong-kong
+  - gas-appliances
+  - reliability-testing
+  - supplier-quality-assurance
+  - mnc-quality-management
 ---
 
 ## Profile

@@ -9,6 +9,7 @@ tags:
   - agent-framework
 summary: "AI concepts from LLM to Agent explained."
 description: "A comprehensive guide to AI core concepts: LLM, Token, Context, Prompt, Tool, MCP, Agent, and Agent Skill, based on a viral 1.1M-view video analysis."
+images: ["/images/og/llm-to-agent-skill-ai-logic.png"]
 ---
 
 ## The Concept Chain

@@ -1,5 +1,5 @@
 ---
-title: "Why My Gmail Account Got Banned Overnight — Lessons from Automating with OpenClaw"
+title: "Why My Gmail Account Got Banned: OpenClaw Lessons"
 date: 2026-05-10T07:33:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - automation
   - api
 summary: "A detailed post-mortem of how automating Gmail with OpenClaw led to an account ban, and the six risk factors that triggered Google's detection systems."
-description: "My Gmail account was suspended after just a few hours of API automation. Here is a thorough analysis of what went wrong, how Google detects bot-like behavior, and the practical steps to prevent it from happening to you."
+description: "My Gmail account was suspended after a few hours of API automation. What went wrong, how Google detects bot-like behaviour, and how to prevent it."
+images: ["/images/og/gmail-account-banned-lessons.png"]
 ---
 
 At approximately 03:24 on the morning of May 10, 2026, my Gmail account — a freshly registered address I had set up specifically to automate Google Tasks synchronization via OAuth — was suspended by Google without warning. No email notification. No appeal prompt. Just a locked door.

@@ -1,5 +1,5 @@
 ---
-title: "Why Can They Be So Confident? — The Dunning-Kruger Effect in Chinese Internet Culture"
+title: "Why Are They So Confident? The Dunning-Kruger Effect"
 date: 2026-06-13T08:25:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - dunning-kruger
   - cultural-analysis
 summary: "Dunning-Kruger meets Chinese internet."
-description: "A deep analysis of An Senyao's viral video on why ignorant people are supremely confident, exploring the Dunning-Kruger Effect, the Puxinnan phenomenon, and overconfidence psychology."
+description: "An analysis of An Senyao's viral video on why ignorant people are so confident: the Dunning-Kruger Effect, the Puxinnan phenomenon and overconfidence."
+images: ["/images/og/why-so-confident-dunning-kruger.png"]
 ---
 
 ## The Question That Broke the Internet

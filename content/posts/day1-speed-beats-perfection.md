@@ -10,6 +10,7 @@ tags:
 summary: "How Reid Hoffman's Day 1 philosophy turns imperfect launches into a competitive advantage."
 description: "The story of SocialNet and LinkedIn shows why speed of learning can matter more than perfection of planning."
 slug: "day1-speed-beats-perfection"
+images: ["/images/og/day1-speed-beats-perfection.png"]
 ---
 
 > If you are not embarrassed by the first version of your product, you've launched too late.

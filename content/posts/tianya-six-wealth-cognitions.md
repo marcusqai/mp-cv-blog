@@ -1,5 +1,5 @@
 ---
-title: "Six Wealth Cognitions from a Viral Tianya Post — Fact-Checked"
+title: "Six Wealth Cognitions from a Tianya Post — Fact-Checked"
 date: 2026-06-13T07:40:00+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - wealth-cognition
 summary: "Six wealth cognitions, fact-checked."
 description: "A deep fact-check of six wealth cognitions from a viral Tianya post, cross-referenced with academic research from Naval Ravikant to Walter Mischel."
+images: ["/images/og/tianya-six-wealth-cognitions.png"]
 ---
 
 ## The Post That Won't Die

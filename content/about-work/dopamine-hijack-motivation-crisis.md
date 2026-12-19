@@ -1,5 +1,5 @@
 ---
-title: "The Dopamine Hijack: Why Smart People Lose Their Drive to Earn"
+title: "The Dopamine Hijack: Why Smart People Lose Motivation"
 date: 2026-06-07T07:30:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - focus
   - organizational-culture
 summary: "Why modern comfort kills ambition and how to rebuild earning motivation."
-description: "How cheap entertainment creates painless poverty, dopamine hijacks reward circuits, and the learned helplessness trap. Practical steps to rebuild motivation and drive."
+description: "How cheap entertainment creates painless poverty, hijacks dopamine reward circuits and builds a learned helplessness trap — plus steps to rebuild drive."
+images: ["/images/og/dopamine-hijack-motivation-crisis.png"]
 ---
 
 ## The Paradox of Modern Poverty

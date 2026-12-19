@@ -1,5 +1,5 @@
 ---
-title: "Exercise Changes Your Brain: What Neuroscience Says and How to Start Today"
+title: "Exercise Changes Your Brain: What Neuroscience Says"
 date: 2026-07-19T05:05:00+08:00
 draft: false
 tags:
@@ -7,7 +7,8 @@ tags:
   - health
   - neuroscience
 summary: "20 minutes to rewire your brain."
-description: "Neuroscience proves exercise changes brain chemistry, structure, and function. A practical guide to using movement as a tool for focus, mood, and cognitive performance."
+description: "Neuroscience shows exercise changes brain chemistry, structure and function — a practical guide to movement for focus, mood and cognition."
+images: ["/images/og/exercise-changes-brain-neuroscience.png"]
 ---
 
 ## The Paradox Nobody Talks About

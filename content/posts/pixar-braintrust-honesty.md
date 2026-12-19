@@ -9,6 +9,7 @@ tags:
   - innovation
 summary: "Candor without ego drives better outcomes."
 description: "How Pixar's Braintrust meetings built a culture of honest feedback without ego, delivering better creative outcomes."
+images: ["/images/og/pixar-braintrust-honesty.png"]
 ---
 
 At Pixar, there is a tradition called the **Braintrust**. Whenever a new film is in production, the director invites a group of experienced creators to watch a rough cut. Everyone watches. Everyone speaks. And the director decides what stays.

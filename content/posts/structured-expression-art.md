@@ -7,7 +7,8 @@ tags:
   - professional-development
   - communication
 summary: "Speak with clarity, logic, and impact."
-description: "A comprehensive guide to structured expression: pyramid principles, seven frameworks (PREP, STAR, FABE, SCQA, AIDA, SPIN, GPEC), workplace templates, and a 30-day training plan."
+description: "A guide to structured expression: pyramid principles, seven frameworks (PREP, STAR, FABE, SCQA, AIDA, SPIN, GPEC), templates and a 30-day plan."
+images: ["/images/og/structured-expression-art.png"]
 ---
 
 ## Structured Expression: The Art of Speaking to the Point

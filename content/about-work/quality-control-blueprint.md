@@ -2,11 +2,12 @@
 title: "The Quality Control Blueprint"
 date: 2026-05-11
 draft: false
-description: "A comprehensive guide to understanding Acceptable Quality Limit (AQL), sampling plans, and random inspection processes for consumer products. Learn how to implement statistically valid quality control in your manufacturing and sourcing operations."
+description: "A guide to Acceptable Quality Limit (AQL), sampling plans, and random inspection for consumer products — statistically valid QC for manufacturing."
 tags: ["quality-management", "aql", "sampling-plans", "inspection", "consumer-products"]
 categories: ["about-work"]
 ShowToc: true
 TocOpen: true
+images: ["/images/og/quality-control-blueprint.png"]
 ---
 
 ## English Version

@@ -1,5 +1,5 @@
 ---
-title: "Terry Fox: The Man Who Stopped, and the People Who Carried On"
+title: "Terry Fox: The Man Who Stopped, and Who Carried On"
 date: 2026-11-20T11:50:00+08:00
 draft: false
 tags:
@@ -10,6 +10,7 @@ summary: "Handing the work on is not failure."
 description: "Terry Fox ran 143 days and 5,373 km before cancer stopped him. The lesson is not endurance at any cost, but support that others can pick up and carry."
 slug: "terry-fox-support-others-can-carry"
 video: "/videos/terry-fox-support-others-can-carry.mp4"
+images: ["/images/og/terry-fox-support-others-can-carry.png"]
 ---
 
 ## Terry Fox: The Man Who Stopped, and the People Who Carried On

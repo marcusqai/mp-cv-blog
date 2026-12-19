@@ -8,7 +8,8 @@ tags:
   - supplier-development
   - leadership
 summary: "A bilingual video presentation on the Cost of Quality — exploring Prevention, Appraisal, and Failure costs, and the 1:10:100 Quality Leverage Effect for supply chain leaders."
-description: "Watch a bilingual executive video on Cost of Quality covering the PAF framework, the 1:10:100 leverage effect, and supply chain transformation from police to coach — with English and Chinese narration."
+description: "A bilingual executive video on Cost of Quality: the PAF framework, the 1:10:100 leverage effect, and shifting the quality function from police to coach."
+images: ["/images/og/cost-of-quality-strategic-video.png"]
 ---
 
 ![Cost of Quality Strategic Video Presentation / 品質成本戰略影片演示](/videos/coq_en_v5_thumb.jpg)

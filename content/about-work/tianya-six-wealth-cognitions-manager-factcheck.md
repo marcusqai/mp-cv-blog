@@ -9,6 +9,7 @@ tags:
   - wealth-cognition
 summary: "Six wealth cognitions reviewed for managers."
 description: "A professional fact-check of six wealth cognitions from a viral Tianya post, examining their validity for managers and leaders through academic research."
+images: ["/images/og/tianya-six-wealth-cognitions-manager-factcheck.png"]
 ---
 
 ## Why This Matters for Managers

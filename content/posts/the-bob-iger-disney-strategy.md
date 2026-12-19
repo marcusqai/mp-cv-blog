@@ -1,5 +1,5 @@
 ---
-title: "The Bob Iger Strategy: Buy Your Competitors, Trust Your People"
+title: "Bob Iger's Disney Strategy: Buy Competitors, Trust People"
 date: 2026-05-22T16:50:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - corporate-strategy
   - disney
 summary: "When Bob Iger became Disney CEO in 2005, he did the unthinkable — he bought Pixar, Marvel, and Lucasfilm instead of competing with them."
-description: "Bob Iger transformed Disney from an aging brand into the global entertainment king by acquiring competitors and trusting creative talent. Three lessons on leadership, competition, and the power of trust."
+description: "Bob Iger transformed Disney by acquiring competitors and trusting creative talent. Three lessons on leadership, competition and the power of trust."
+images: ["/images/og/the-bob-iger-disney-strategy.png"]
 ---
 
 In 2005, when Bob Iger became the chief executive of The Walt Disney Company, Disney was facing a severe crisis.

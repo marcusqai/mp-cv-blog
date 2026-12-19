@@ -11,6 +11,7 @@ summary: "Make it safe to stop the line early."
 description: "Toyota's andon cord gives every worker the right to stop the line and asks leaders to respond with support, not blame."
 slug: "toyota-andon-cord-right-to-stop-the-line"
 video: "/videos/toyota-andon-cord-right-to-stop-the-line.mp4"
+images: ["/images/og/toyota-andon-cord-right-to-stop-the-line.png"]
 ---
 
 ## Toyota's Andon Cord: The Right to Stop the Line

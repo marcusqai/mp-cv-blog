@@ -1,5 +1,5 @@
 ---
-title: "Morning Management Story: Michèle Peluso's Reversal Leadership"
+title: "Michèle Peluso: Leadership That Reverses Teams"
 date: 2026-09-12T13:20:00+08:00
 draft: false
 tags:
@@ -8,8 +8,9 @@ tags:
   - organizational-culture
   - psychological-safety
 summary: "How trust turns troubled teams around."
-description: "Michèle Peluso's cross-industry career offers a practical framework for reversal leadership: restore trust, surface risk, remove obstacles, and move forward."
+description: "Michèle Peluso's cross-industry career offers a practical framework for reversal leadership: restore trust, surface risk, remove obstacles and move on."
 slug: "michele-peluso-reversal-leadership"
+images: ["/images/og/michele-peluso-reversal-leadership.png"]
 ---
 
 > Real leadership is not making every problem look small. It is helping a team face reality honestly and move forward together.

@@ -1,5 +1,5 @@
 ---
-title: "How to Install OpenClaw on Android Phone — Complete Setup Guide with Real Problems & Fixes"
+title: "How to Install OpenClaw on Android with Termux: Full Guide"
 date: 2026-05-09T17:28:56+08:00
 draft: false
 tags:
@@ -7,7 +7,8 @@ tags:
   - openclaw
   - android
 summary: "A step-by-step guide to installing OpenClaw on Android via Termux, enabling WiFi ADB, setting up SSH, and pairing with a Gateway server — with solutions to 6 real-world problems."
-description: "Complete guide to installing OpenClaw AI agent framework on Android phone via Termux, covering WiFi ADB setup, SSH access, Gateway pairing, and fixes for 6 common problems including MIUI restrictions and Node pairing failures."
+description: "Installing OpenClaw on Android via Termux: WiFi ADB, SSH access, Gateway pairing, and fixes for six common problems including MIUI restrictions."
+images: ["/images/og/openclaw-android-install.png"]
 ---
 
 ## Introduction

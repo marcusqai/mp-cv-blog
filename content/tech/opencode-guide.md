@@ -8,7 +8,8 @@ tags:
   - open-source
   - developer-tools
 summary: "Complete guide to OpenCode - open-source AI coding agent with 75+ model providers."
-description: "Comprehensive guide covering installation, configuration, custom agents, commands, skills, tools, permissions, MCP integration, and comparison with Claude Code and Codex."
+description: "A guide to OpenCode: installation, configuration, custom agents, commands, skills, tools, permissions, MCP, and comparison with Claude Code and Codex."
+images: ["/images/og/opencode-guide.png"]
 ---
 
 

@@ -9,6 +9,7 @@ tags:
   - server
 summary: "A ready-to-use bash script for fresh Ubuntu 24.04 LTS servers — timezone, mirrors, SSH, Docker, and essential tools."
 description: "A ready-to-use bash script for fresh Ubuntu 24.04 LTS servers — timezone, mirrors, SSH, Docker, and essential tools."
+images: ["/images/og/ubuntu-2404-server-setup-guide.png"]
 ---
 
 ## Overview

@@ -1,5 +1,5 @@
 ---
-title: "Navigating EMEA Compliance for Outdoor Charcoal Cooking Appliances / 戶外木炭烹飪設備 EMEA 合規指南"
+title: "EMEA Compliance for Outdoor Charcoal Cooking Appliances"
 date: 2026-05-08T01:35:00+08:00
 draft: false
 tags:
@@ -9,7 +9,8 @@ tags:
   - product-safety
   - supplier-development
 summary: "A bilingual compliance guide for outdoor charcoal cooking appliances targeting EMEA markets — covering GPSR, EN 1860, REACH, PFAS, food contact materials, and UKCA marking. / 針對 EMEA 市場戶外木炭烹飪設備的雙語合規指南——涵蓋 GPSR、EN 1860、REACH、PFAS、食品接觸材料及 UKCA 標記。"
-description: "Essential bilingual compliance roadmap for outdoor charcoal cooking equipment: GPSR Regulation 2023/988, EN 1860 series, REACH chemical requirements including PFAS in covers, food contact material rules, and UKCA marking."
+description: "A bilingual compliance roadmap for outdoor charcoal cooking equipment: GPSR, EN 1860, REACH/PFAS, food-contact rules and UKCA marking."
+images: ["/images/og/emea-outdoor-cooking-appliance-compliance-guide.png"]
 ---
 
 ## 🎬 Video Presentation

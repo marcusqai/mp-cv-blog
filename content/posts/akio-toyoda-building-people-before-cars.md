@@ -8,7 +8,8 @@ tags:
   - organizational-culture
   - toyota
 summary: "How Akio Toyoda saved Toyota by putting people first."
-description: "The story of Akio Toyoda, the racing driver who became CEO of the worlds largest automaker, and his philosophy that building people comes before building cars."
+description: "The story of Akio Toyoda, the racing driver who became CEO of the world's largest automaker, and his belief that building people comes before cars."
+images: ["/images/og/akio-toyoda-building-people-before-cars.png"]
 ---
 
 ## The Racing Driver Who Inherited a Crisis

@@ -1,5 +1,5 @@
 ---
-title: "Rich Habits at Work: The Daily Rituals That Predict Professional Success"
+title: "Rich Habits at Work: Daily Rituals That Predict Success"
 date: 2026-06-13T20:20:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - habit-formation
   - professional-development
 summary: "Rich habits for workplace success."
-description: "How to apply Thomas Corley's 5-year study of 233 wealthy individuals to your daily work — with specific frameworks for reading, goal-setting, exercise, networking, and financial habits that compound over decades."
+description: "Applying Thomas Corley's 5-year study of 233 wealthy people to daily work: reading, goal-setting, exercise, networking and financial habits."
+images: ["/images/og/rich-habits-at-work.png"]
 ---
 
 ## The 5-Year Study That Changed Everything

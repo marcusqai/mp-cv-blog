@@ -1,5 +1,5 @@
 ---
-title: "Why Buffett and Li Ka-shing Are Both Hoarding Cash in 2026: A Data-Driven Analysis"
+title: "Why Buffett and Li Ka-shing Are Hoarding Cash in 2026"
 date: 2026-05-18T09:30:00+08:00
 draft: false
 tags:
@@ -9,7 +9,8 @@ tags:
   - risk-management
   - market-analysis
 summary: "Two of the greatest investors in history are simultaneously building record cash piles. What does this rare parallel signal mean for markets in 2026 and beyond?"
-description: "Warren Buffett holds $397.4B in cash while Li Ka-shing has cashed out ~HK$1,555B. This article analyzes their parallel strategies, historical patterns, and what it means for investors."
+description: "Warren Buffett holds $397.4B in cash while Li Ka-shing cashed out ~HK$1,555B. Parallel strategies, historical patterns and what it means for investors."
+images: ["/images/og/why-buffett-li-kashing-hoarding-cash-2026.png"]
 ---
 
 ## The Signal Nobody Wants to Ignore

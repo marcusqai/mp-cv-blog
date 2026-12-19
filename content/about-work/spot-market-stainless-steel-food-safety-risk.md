@@ -1,5 +1,5 @@
 ---
-title: "Why Spot-Market Stainless Steel Fails Food Safety: A Procurement Risk Analysis"
+title: "Why Spot-Market Stainless Steel Fails Food Safety"
 date: 2026-06-02T09:50:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - food-safety
   - material-selection
 summary: "The hidden risks of buying food-grade stainless steel from spot markets."
-description: "Spot-market stainless steel for food containers carries grade substitution, fake certificates, and traceability risks. This analysis covers why qualified mills matter."
+description: "Spot-market stainless steel for food containers carries grade substitution, fake certificates and traceability risks — and why qualified mills matter."
+images: ["/images/og/spot-market-stainless-steel-food-safety-risk.png"]
 ---
 
 ## The Problem: The Stainless Steel You Bought May Not Be What You Paid For

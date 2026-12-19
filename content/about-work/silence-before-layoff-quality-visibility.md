@@ -1,5 +1,5 @@
 ---
-title: "The Silence Before the Layoff: What Quality Professionals Must Know About Workplace Visibility"
+title: "The Silence Before the Layoff: Why Quality Must Speak Up"
 date: 2026-06-06T14:54:15+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - organizational-culture
 summary: "Why silence gets you fired first"
 description: "A director shares what determines layoff lists. It is not performance. It is silence."
+images: ["/images/og/silence-before-layoff-quality-visibility.png"]
 ---
 
 ## English Version

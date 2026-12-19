@@ -7,7 +7,8 @@ tags:
   - reflection
   - personal-growth
 summary: "Review turns experience into growth."
-description: "A comprehensive guide to the review methodology: U-shaped learning cycle, five misconceptions, practical templates, and a 30-day habit plan for work and life."
+description: "A guide to the review methodology: the U-shaped learning cycle, five misconceptions, practical templates and a 30-day habit plan for work and life."
+images: ["/images/og/the-power-of-review.png"]
 ---
 
 ## The Power of Review: Turning Experience into Ability

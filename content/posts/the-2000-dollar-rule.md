@@ -7,7 +7,8 @@ tags:
   - management
   - hospitality
 summary: "How the Ritz-Carlton's $2,000 empowerment rule proves that trust is the most powerful management tool."
-description: "How the Ritz-Carlton's $2,000 empowerment rule proves that trust is the most powerful management tool — and why every leader should empower their front-line teams."
+description: "How the Ritz-Carlton's $2,000 empowerment rule shows that trust is the most powerful management tool — and why leaders should empower front-line teams."
+images: ["/images/og/the-2000-dollar-rule.png"]
 ---
 
 Every employee at the Ritz-Carlton — from the front desk clerk to the housekeeper — carries a card in their pocket. On that card is a simple rule:

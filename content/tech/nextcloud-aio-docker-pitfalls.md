@@ -1,5 +1,5 @@
 ---
-title: "Nextcloud AIO Docker: 5 Pitfalls I Hit During Setup (and How to Fix Them)"
+title: "Nextcloud AIO Docker: 5 Pitfalls and How to Fix Them"
 date: 2026-05-12T02:47:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - nextcloud
   - self-hosted
 summary: "A detailed walkthrough of every error I hit deploying Nextcloud AIO with Docker, and the exact fixes for each one."
-description: "Installing Nextcloud AIO with Docker sounds straightforward until it isn't. Here are five real issues I encountered — Docker API version mismatch, Portainer volume prefix bugs, port conflicts, Cloudflare Tunnel misconfiguration, and named volume naming traps — with exact commands and solutions."
+description: "Five real Nextcloud AIO Docker problems — API version mismatch, Portainer volume prefix bugs, port conflicts, Cloudflare Tunnel and volume naming traps."
+images: ["/images/og/nextcloud-aio-docker-pitfalls.png"]
 ---
 
 ## Overview

@@ -7,7 +7,8 @@ tags:
   - management
   - mindfulness
 summary: "Put down the empty bucket and let your arms finally rest."
-description: "A production manager reveals how carrying empty buckets all day exhausts workers — and what it teaches us about cognitive load, emotional baggage, and the art of letting go."
+description: "A production manager reveals how carrying empty buckets all day exhausts workers — a lesson on cognitive load, emotional baggage and letting go."
+images: ["/images/og/weight-of-empty-bucket.png"]
 ---
 
 ## The Weight of an Empty Bucket

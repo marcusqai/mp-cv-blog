@@ -11,6 +11,7 @@ summary: "Three checks can share one blind spot."
 description: "United 232 lost all three hydraulic systems after a fan disk failed. The NTSB blamed human factors in inspection, not missing procedures."
 slug: "united-232-three-checks-one-blind-spot"
 video: "/videos/united-232-three-checks-one-blind-spot.mp4"
+images: ["/images/og/united-232-three-checks-one-blind-spot.png"]
 ---
 
 ## United 232: When Three Checks Share One Blind Spot

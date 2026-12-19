@@ -1,5 +1,5 @@
 ---
-title: "Bridging the Gap: Why Flat-Panel Corrosion Standards Fail Real-World Manufacturing"
+title: "Why Flat-Panel Corrosion Standards Fail in Manufacturing"
 date: 2026-05-05T10:00:00+02:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - astm-standards
 summary: "A technical deep-dive into why ASTM flat-panel corrosion testing standards create fundamental mismatches when applied to complex 3D manufacturing products."
 description: "A technical deep-dive into why ASTM flat-panel corrosion testing standards create fundamental mismatches when applied to complex 3D manufacturing products."
+images: ["/images/og/bridging-flat-panel-corrosion-standards.png"]
 ---
 
 Recent updates to environmental and corrosion testing protocols across the industry have introduced highly restrictive benchmarks for product quality. Many new standards mandate that metal products must achieve "no visible surface corrosion"—specifically an ASTM D610 Grade 9 rating—after 24 hours of 5% salt fog exposure (ASTM B117) and 24 hours of 95% humidity.

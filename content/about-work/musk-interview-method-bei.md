@@ -1,5 +1,5 @@
 ---
-title: "The Musk Interview Method: Why Behavioral Event Interviewing Reveals Real Talent"
+title: "The Musk Interview Method: Behavioral Event Interviewing"
 date: 2026-06-02T09:15:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - problem-solving
   - hiring-methods
 summary: "How Elon Musk identifies real problem-solvers through layered questioning."
-description: "Elon Musk uses a layered interview approach rooted in Behavioral Event Interviewing. This article explains the method, its psychological foundations, and how to apply it in hiring."
+description: "Elon Musk's layered interview approach is rooted in Behavioral Event Interviewing. The method, its psychology, and how to apply it in hiring."
+images: ["/images/og/musk-interview-method-bei.png"]
 ---
 
 ## The Problem: Resume Packaging Has Broken Hiring

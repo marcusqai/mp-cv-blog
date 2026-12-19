@@ -1,5 +1,5 @@
 ---
-title: "First Principles at Work: From Aristotle to Your Monday Morning Meeting"
+title: "First Principles at Work: From Aristotle to Monday Meetings"
 date: 2026-06-13T20:15:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - innovation
   - mental-models
 summary: "First principles for daily work decisions."
-description: "How to apply first principles thinking at work — from decomposing project failures to reconstructing team processes, with detailed frameworks for managers, engineers, and cross-functional leaders."
+description: "How to apply first principles thinking at work: from decomposing project failures to rebuilding team processes, with frameworks for managers and engineers."
+images: ["/images/og/first-principles-at-work.png"]
 ---
 
 ## The $54,000 Question at Your Next Meeting

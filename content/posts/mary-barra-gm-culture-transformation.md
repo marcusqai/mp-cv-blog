@@ -8,6 +8,7 @@ tags:
   - management
 summary: "Mary Barra rebuilt GM by fixing culture, not just products."
 description: "In 2014, Mary Barra became GM CEO and faced a massive recall crisis. She chose transparency, accountability, and fundamental culture change over cover-ups."
+images: ["/images/og/mary-barra-gm-culture-transformation.png"]
 ---
 
 ## Mary Barra's Culture Transformation at General Motors

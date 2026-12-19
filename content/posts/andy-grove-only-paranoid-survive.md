@@ -7,13 +7,14 @@ categories:
   - 領導力
   - 故事
 tags:
-  - Intel
-  - Andy Grove
-  - 策略轉折點
-  - 轉型
+  - intel
+  - andy-grove
+  - strategic-inflection
+  - transformation
 description: "英特爾從記憶體轉向微處理器的關鍵決策，以及葛洛夫的管理哲學"
 slug: "andy-grove-only-paranoid-survive"
 video: "/videos/andy-grove-only-paranoid-survive.mp4"
+images: ["/images/og/andy-grove-only-paranoid-survive.png"]
 ---
 
 

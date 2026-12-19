@@ -1,5 +1,5 @@
 ---
-title: "The Architecture of Time — A Pyramid of Academic Productivity"
+title: "The Architecture of Time: A Pyramid of Academic Productivity"
 date: 2026-05-11T12:15:00+08:00
 draft: false
 tags:
@@ -7,7 +7,8 @@ tags:
   - management
   - organizational-culture
 summary: "A pyramid infographic reveals how much real writing survives the week for academics — from zero minutes in the abyss to three hours at the serene peak."
-description: "An academic productivity pyramid reveals the brutal reality of how much focused writing time survives each week. From the inbox avalanche at the bottom to the protected writing block at the top."
+description: "An academic productivity pyramid shows how much focused writing time survives each week — from the inbox avalanche to the protected writing block."
+images: ["/images/og/academic-productivity-pyramid.png"]
 ---
 
 There is a viral infographic that circulates among academics every few months. It is called the **"Pyramid of Academic Writing Time,"** and it is simultaneously hilarious and devastating.

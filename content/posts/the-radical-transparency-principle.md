@@ -1,5 +1,5 @@
 ---
-title: "The Radical Transparency Principle: Why Bridgewater Records Every Meeting"
+title: "The Radical Transparency Principle: Bridgewater's Meetings"
 date: 2026-05-31T11:20:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - management
   - decision-making
 summary: "Ray Dalio recorded every meeting at Bridgewater so every employee could hear top-level decisions. Radical transparency built a $150 billion empire."
-description: "Ray Dalio, founder of the world's largest hedge fund, made every meeting accessible to every employee. Radical transparency and idea meritocracy became the foundation of Bridgewater Associates' extraordinary success."
+description: "Ray Dalio made every meeting accessible to every employee. Radical transparency and idea meritocracy became the foundation of Bridgewater's success."
+images: ["/images/og/the-radical-transparency-principle.png"]
 ---
 
 In the world of finance, secrets are currency. Information is power. And power is closely guarded.

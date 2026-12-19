@@ -20,7 +20,7 @@ ShowBreadCrumbs = true
 ShowCodeCopyButtons = true
 ShowToc = false
 env = "production"
-images = [ "/images/social-share.svg" ]
+images = [ "/images/social-share.png" ]
 
 [[params.socialIcons]]
 name = "github"

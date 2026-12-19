@@ -1,5 +1,5 @@
 ---
-title: "Agent-Browser: Why Every AI Agent Needs Eyes and Hands on the Web"
+title: "Agent-Browser: Giving AI Agents Eyes and Hands on the Web"
 date: 2026-05-15T19:34:40+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - openclaw
   - ai-agents
 summary: "How a Rust-native browser automation CLI gives AI agents the ability to see, click, and interact with any website."
-description: "Discover how Agent-Browser transforms AI agents from text-only assistants into full web automation powerhouses, with practical examples from real deployments."
+description: "How Agent-Browser turns AI agents from text-only assistants into full web automation tools, with practical examples from real deployments."
+images: ["/images/og/agent-browser-ai-agent-web.png"]
 ---
 
 ## The Problem: AI Agents That Can Only Read Text

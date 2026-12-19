@@ -1,5 +1,5 @@
 ---
-title: "The 5 Second Rule: How a Simple Countdown Can Beat Procrastination"
+title: "The 5 Second Rule: A Countdown to Beat Procrastination"
 date: 2026-07-19T04:54:00+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - self-discipline
 summary: "5 seconds to beat procrastination."
 description: "Mel Robbins' 5 Second Rule uses neuroscience to overcome procrastination. A simple countdown that transforms how you act in life and work."
+images: ["/images/og/five-second-rule-beat-procrastination.png"]
 ---
 
 ## The Moment Everything Changes

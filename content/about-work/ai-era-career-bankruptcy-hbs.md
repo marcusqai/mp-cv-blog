@@ -1,5 +1,5 @@
 ---
-title: "Don't Let Your Career Go Bankrupt: Career Balance Sheet in the AI Era"
+title: "Career Balance Sheet: Don't Go Bankrupt in the AI Era"
 date: 2026-07-27T09:42:00+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - career-balance-sheet
 summary: "AI era career bankruptcy strategy"
 description: "Harvard Business School career framework: Career Balance Sheet for AI-era strategic career design and management."
+images: ["/images/og/ai-era-career-bankruptcy-hbs.png"]
 ---
 
 ## Career Bankruptcy in the AI Era: Harvard Business School's New Generation Career Studies

@@ -9,6 +9,7 @@ tags:
   - data-analysis
 summary: "Add a fiscal year column in Power Query using a simple M code formula based on your fiscal start month."
 description: "Step-by-step guide to creating a fiscal year custom column in Power Query Editor with M code formulas for April-start and October-start fiscal years."
+images: ["/images/og/power-query-fiscal-year-column.png"]
 ---
 
 # How to Add a Fiscal Year Column in Power Query Editor

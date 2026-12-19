@@ -1,5 +1,5 @@
 ---
-title: "The Resistance Paradox: Why Engineering Transformations Fail Even When the Technology Is Perfect"
+title: "The Resistance Paradox: Why Engineering Change Fails"
 date: 2026-05-24T15:10:00+08:00
 draft: false
 tags:
@@ -8,7 +8,8 @@ tags:
   - change-management
   - organizational-culture
 summary: "Chad Jackson's research reveals that 45% of engineering transformation obstacles come from emotional resistance, not technical gaps, fundamentally reshaping how quality leaders should approach change."
-description: "A deep analysis of Chad Jackson's Resistance Paradox research, showing how human resistance, not technology, is the primary barrier to engineering and quality transformation, and what quality leaders can do about it."
+description: "Chad Jackson's Resistance Paradox research: why human resistance, not technology, is the main barrier to engineering and quality transformation."
+images: ["/images/og/the-resistance-paradox-engineering-transformation.png"]
 ---
 
 ## English Version

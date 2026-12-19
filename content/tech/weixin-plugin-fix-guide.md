@@ -1,5 +1,5 @@
 ---
-title: "Fixing OpenClaw Weixin Plugin After Reinstallation: A Step-by-Step Guide"
+title: "Fixing the OpenClaw Weixin Plugin: A Step-by-Step Guide"
 date: 2026-05-08T14:00:00+08:00
 draft: false
 tags:
@@ -9,7 +9,8 @@ tags:
   - server
   - plugin-troubleshooting
 summary: "A practical guide to fixing the @tencent-weixin/openclaw-weixin plugin after configuration reset — covering version conflicts, missing install records, and peer dependency symlinks."
-description: "After reinstalling the Weixin plugin configuration on OpenClaw, the plugin stopped loading. This post walks through the three root causes and the six-step fix that restored full functionality."
+description: "After reinstalling the Weixin plugin on OpenClaw, it stopped loading. The three root causes and the six-step fix that restored it."
+images: ["/images/og/weixin-plugin-fix-guide.png"]
 ---
 
 After reinstalling the Weixin plugin configuration on my OpenClaw instance, the plugin refused to load. The Gateway started with only three plugins, and Weixin was completely invisible.

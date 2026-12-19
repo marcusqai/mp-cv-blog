@@ -8,7 +8,8 @@ tags:
   - supplier-management
   - apac
 summary: "A structured approach to establishing supplier management systems that deliver consistent, long-term quality excellence across diverse manufacturing regions."
-description: "A structured approach to establishing supplier management systems that deliver consistent, long-term quality excellence across diverse manufacturing regions — from APAC challenges to global standards."
+description: "A structured approach to supplier management systems that deliver consistent, long-term quality across manufacturing regions — from APAC to global."
+images: ["/images/og/sustainable-supplier-management-systems.png"]
 ---
 
 A supplier management system is not a document. It is not a checklist you fill out once a year and file away. It is a **living architecture** — a set of interconnected practices, relationships, and feedback loops that determine whether your products reach customers with the quality they expect, or whether they arrive with defects, complaints, and recalls.

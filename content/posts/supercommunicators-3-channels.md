@@ -8,7 +8,8 @@ tags:
   - psychology
   - leadership
 summary: "Three channels, one master skill."
-description: "Charles Duhigg's framework for unlocking connection: practical, emotional, and social conversations — and why matching the right channel is the secret of supercommunicators."
+description: "Charles Duhigg's framework for connection: practical, emotional and social conversations — and why matching the right channel matters."
+images: ["/images/og/supercommunicators-3-channels.png"]
 ---
 
 ## The Dance Nobody Taught Us

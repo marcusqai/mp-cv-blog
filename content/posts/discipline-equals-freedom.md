@@ -1,5 +1,5 @@
 ---
-title: "Discipline Equals Freedom: Why Your Morning Routine Is Not a Chore"
+title: "Discipline Equals Freedom: Why Routine Isn't a Chore"
 date: 2026-05-30T12:55:00+08:00
 draft: false
 tags:
@@ -7,7 +7,8 @@ tags:
   - organizational-culture
   - management
 summary: "Discipline is not the enemy of freedom. It is the foundation of it."
-description: "Jocko Willink's philosophy reveals why a strict morning routine, automated systems, and daily habits are not constraints — they are the very things that give you the freedom to focus on what matters most."
+description: "Jocko Willink's philosophy on why a strict morning routine, automated systems and daily habits free you to focus on what matters most."
+images: ["/images/og/discipline-equals-freedom.png"]
 ---
 
 Most people think discipline and freedom are opposites. They imagine that if they could just break free from routines, schedules, and obligations, they would finally be "free" to do whatever they want.

@@ -1,5 +1,5 @@
 ---
-title: "The Feynman Learning Method 2.0 — Learn Anything Faster with AI"
+title: "The Feynman Learning Method 2.0: Learn Faster with AI"
 date: 2026-06-13T08:16:00+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - professional-development
 summary: "Feynman Method 2.0 with AI prompts."
 description: "How to upgrade Richard Feynman's classic 4-step learning technique with AI tools and prompt engineering for faster, deeper learning."
+images: ["/images/og/feynman-learning-method-2-0.png"]
 ---
 
 ## The Simplest Test of Understanding

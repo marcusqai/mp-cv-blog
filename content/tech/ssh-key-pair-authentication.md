@@ -1,5 +1,5 @@
 ---
-title: "SSH Key Pair Authentication: A Secure and Elegant Way to Login"
+title: "SSH Key Pair Authentication: Secure, Simple Login"
 date: 2026-05-07T00:28:00+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - security
 summary: "How to set up SSH key pair authentication for passwordless Linux server access."
 description: "How to set up SSH key pair authentication for passwordless Linux server access."
+images: ["/images/og/ssh-key-pair-authentication.png"]
 ---
 
 To log into a Linux server without a password, the safest and most elegant approach is **SSH Key Pair Authentication**. Think of it as an electronic lock for your server — and you hold the only key.

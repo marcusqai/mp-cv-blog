@@ -8,7 +8,8 @@ tags:
   - career-growth
   - management
 summary: "The Peter Principle reveals a cruel irony: organizations promote their best performers until they reach a position they cannot handle, then leave them there."
-description: "Dr. Laurence J. Peter introduced the Peter Principle in 1969. This infographic-based exploration explains why competence gets promoted to incompetence and how companies can break the hierarchical trap."
+description: "Dr. Laurence J. Peter introduced the Peter Principle in 1969. Why competence gets promoted to incompetence, and how companies can break the trap."
+images: ["/images/og/the-peter-principle.png"]
 ---
 
 In the world of management theory, there is a concept that is as quietly devastating as it is universally true. It was first introduced by **Dr. Laurence J. Peter in 1969**, and it has been sabotaging careers and companies ever since.

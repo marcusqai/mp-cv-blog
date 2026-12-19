@@ -8,6 +8,7 @@ tags:
   - passport-photo
 summary: "AI passport photo generator for HK"
 description: "Create HK-compliant passport photos using AI prompts and post-processing."
+images: ["/images/og/ai-passport-photo-hk.png"]
 ---
 
 ## The Challenge

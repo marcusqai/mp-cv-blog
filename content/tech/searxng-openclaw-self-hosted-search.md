@@ -10,7 +10,8 @@ tags:
   - docker
   - self-hosted
 summary: "A complete guide to installing SearXNG on a Synology NAS, fixing common permission issues, enabling the JSON API, and integrating it as a free web search provider in OpenClaw."
-description: "Step-by-step tutorial for deploying SearXNG on Synology NAS with Docker, resolving file permission problems, enabling JSON API access, and connecting it to OpenClaw for private, unlimited web search."
+description: "Deploy SearXNG on Synology NAS with Docker: file permissions, JSON API access, and connecting it to OpenClaw for private, unlimited web search."
+images: ["/images/og/searxng-openclaw-self-hosted-search.png"]
 ---
 
 ## The Problem

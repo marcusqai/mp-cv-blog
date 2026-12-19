@@ -1,5 +1,5 @@
 ---
-title: "Game Design Principles That Solve Focus Problems in Parenting and Team Management"
+title: "Game Design Principles for Focus in Parenting and Teams"
 date: 2026-06-06T19:17:14+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - productivity
 summary: "Game design that fixes focus"
 description: "Four game design mechanisms that transform homework and team management through feedback, difficulty, and choice."
+images: ["/images/og/game-design-focus-mechanisms.png"]
 ---
 
 ## English Version

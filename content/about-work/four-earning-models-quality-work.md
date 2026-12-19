@@ -1,5 +1,5 @@
 ---
-title: "From Clock-Worker to Value-Creator: Four Money-Making Models Applied to Quality Work"
+title: "Four Earning Models: From Clock-Worker to Value-Creator"
 date: 2026-06-06T12:56:01+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - business-models
 summary: "Four earning models for quality work"
 description: "Four money-making models reveal why 90% of quality workers are stuck. Learn how to upgrade from selling time to building value."
+images: ["/images/og/four-earning-models-quality-work.png"]
 ---
 
 

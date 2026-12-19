@@ -1,5 +1,5 @@
 ---
-title: "Self-Hosted Bilibili Video Analysis with Vosk and AI Assistant"
+title: "Self-Hosted Bilibili Video Analysis with Vosk and AI"
 date: 2026-06-07T06:50:00+08:00
 draft: false
 tags:
@@ -9,6 +9,7 @@ tags:
   - ai
 summary: "Local Chinese video analysis pipeline."
 description: "A self-hosted pipeline: download, transcribe with Vosk cn-0.22, analyze with an AI assistant, output PDF reports."
+images: ["/images/og/bilibili-vosk-local-video-analysis.png"]
 ---
 
 ## The Problem

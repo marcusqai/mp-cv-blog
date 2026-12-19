@@ -7,9 +7,10 @@ tags:
   - conflict-resolution
   - leadership
 summary: "Agree on what is real before peace."
-description: "In 1949 Ralph Bunche opened the Rhodes armistice talks by defining what the room could decide, and what it could not. A bounded agreement is still progress."
+description: "In 1949 Ralph Bunche opened the Rhodes armistice talks by defining what the room could decide — and what it could not. A bounded agreement is progress."
 slug: "ralph-bunche-first-agree-on-something-real"
 video: "/videos/ralph-bunche-first-agree-on-something-real.mp4"
+images: ["/images/og/ralph-bunche-first-agree-on-something-real.png"]
 ---
 
 ## Ralph Bunche: First, Agree on Something Real

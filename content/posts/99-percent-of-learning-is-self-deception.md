@@ -1,14 +1,15 @@
 ---
-title: "99% of Learning Is Self-Deception - Lessons from 'Learn How to Learn'"
+title: "99% of Learning Is Self-Deception: Book Lessons"
 date: 2026-06-09T07:30:00+08:00
 draft: false
 tags:
   - career
   - learning-methods
   - deliberate-practice
-  - Feynman-technique
+  - feynman-technique
 summary: "Why 16 years of schooling may have taught you nothing real."
 description: "A deep analysis of the book 'Learn How to Learn' by Liu Lan - why 99% of conventional learning is self-deception, and what actually works."
+images: ["/images/og/99-percent-of-learning-is-self-deception.png"]
 ---
 
 ## The Uncomfortable Truth: Your "Hard Work" May Be an Illusion

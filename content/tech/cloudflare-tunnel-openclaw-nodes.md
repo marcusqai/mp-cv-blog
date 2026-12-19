@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare Tunnel: Expose Your Home Server and Connect Remote Nodes Securely"
+title: "Cloudflare Tunnel: Expose a Home Server and Connect Nodes"
 date: 2026-05-12T03:00:00+08:00
 draft: false
 tags:
@@ -9,7 +9,8 @@ tags:
   - networking
   - openclaw
 summary: "How I used Cloudflare Tunnel to expose a home server to the internet without port forwarding, then connected remote nodes through it."
-description: "A step-by-step guide to setting up Cloudflare Tunnel on a home server, configuring ingress rules, and connecting remote nodes securely without opening any router ports."
+description: "A step-by-step guide to Cloudflare Tunnel on a home server: ingress rules and connecting remote nodes securely without opening router ports."
+images: ["/images/og/cloudflare-tunnel-openclaw-nodes.png"]
 ---
 
 ## Overview

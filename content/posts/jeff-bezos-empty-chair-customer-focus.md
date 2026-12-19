@@ -1,5 +1,5 @@
 ---
-title: "Jeff Bezos and the Empty Chair: Bringing the Customer into the Meeting"
+title: "Jeff Bezos and the Empty Chair: Customer Focus in Meetings"
 date: 2026-10-09T08:27:24+08:00
 draft: false
 tags:
@@ -8,6 +8,7 @@ tags:
   - decision-making
 summary: "Customer needs belong in every decision."
 description: "How the empty-chair practice makes customer focus tangible, improves cross-functional decisions, and helps teams verify whether experiences truly improve."
+images: ["/images/og/jeff-bezos-empty-chair-customer-focus.png"]
 ---
 
 Some Amazon teams have used an empty chair in meetings to represent the customer who is not in the room. The practice turns the abstract principle of customer centricity into a visible reminder: whenever people discuss a product, process, or service, they should reconsider the decision from the user's point of view.

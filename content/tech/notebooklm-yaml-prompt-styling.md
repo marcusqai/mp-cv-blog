@@ -8,6 +8,7 @@ tags:
   - automation
 summary: "Use structured YAML prompts to precisely control AI-generated slide designs."
 description: "Learn how to use YAML syntax as a visual spec sheet for AI presentation tools, covering color palettes, typography, design systems, and output constraints."
+images: ["/images/og/notebooklm-yaml-prompt-styling.png"]
 ---
 
 ## The Problem with AI-Generated Slides
